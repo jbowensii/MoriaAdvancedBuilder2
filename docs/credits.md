@@ -104,6 +104,19 @@ Tobi's content came with its own thanks and asset credits. They are kept here.
 - [Erebor Throne](https://skfb.ly/6TOAX) by wotrin, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
 - [Orcrist](https://skfb.ly/6S9RX) by Brice_VIARD, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
 
+**More 3D models**
+
+- [Tentacle](https://skfb.ly/6W6HF) by • Less •, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+- [Octopus](https://skfb.ly/oD8BW) by rayleighsyafiq, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+- [King Crab](https://skfb.ly/PGZT) by Auckland Museum, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+- [Salmon](https://skfb.ly/oHLWK) by all of life, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+- [Shrimp](https://skfb.ly/oErqZ) by farizulazman, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+- [Cooked Shrimp Low poly](https://skfb.ly/oQ7nC) by cptoey, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+- [Lobster 3d Modle Free](https://skfb.ly/pMOUw) by iRahulRajput, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+- [LOBSTER TAIL](https://skfb.ly/ovMXY) by CrabChill, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+- [Fish](https://skfb.ly/6U7u6) by Yimit, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+- [Salmon sashimi](https://skfb.ly/oAxMs) by usefulspunforsup, licensed under [Creative Commons Attribution](http://creativecommons.org/licenses/by/4.0/).
+
 ### Paid assets
 
 - [The Armory Collection](https://www.patreon.com/collection/1294745?view=expanded) from [Louis Lux](https://www.patreon.com/cw/louislux).
