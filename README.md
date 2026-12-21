@@ -176,6 +176,13 @@ Tobi's fishing expansion (fishing piers, the **Fishing Stool** and seafood) is i
 
 > [!NOTE]
 > Fishing needs a licence file from TobiIchiro. Without it, the fishing pieces and recipes stay hidden. The rest of the mod works without one.
+>
+> **Where the licence file goes:** put `AB2_Fishing.license` in your save-games folder, next to your worlds. Type the path into the File Explorer address bar:
+>
+> - Epic: `%LOCALAPPDATA%\Moria\Saved\SaveGamesEpic`
+> - Steam: `%LOCALAPPDATA%\Moria\Saved\SaveGamesSteam`
+>
+> Game updates, mod updates and uninstalling the mod do not touch that folder, so you place the file once. The licence is personal: do not share it.
 
 ### New world types
 
