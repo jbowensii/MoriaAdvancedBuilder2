@@ -56,7 +56,9 @@ Run the newer installer over the old one. You do not need to uninstall first.
 2. Open Windows Settings, Apps, and uninstall **Advanced Builder 2**.
 3. Setup asks if you want to keep your settings files. Answer Yes to keep them, or No to remove everything.
 
-Your worlds and your own saved buildings are not removed. A world made with one of the mod's new world types (Bundushathûr or Legacy) needs the mod to load.
+Your worlds and your own saved buildings are not removed. A world made with one of the mod's new world types (Bundushathûr or Legacy\*) needs the mod to load.
+
+\* *You must own all the DLC packs for the game to create or join a Legacy world.*
 
 ## Playing on a server
 

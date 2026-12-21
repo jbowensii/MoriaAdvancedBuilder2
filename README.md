@@ -22,6 +22,37 @@
 
 ---
 
+> [!IMPORTANT]
+> **Fan-made community project. Unofficial.**
+> This is a fan-made project and is not affiliated with, endorsed by, or sponsored by [Free Range Games](https://www.freerangegames.com/), [North Beach Games](https://northbeachgames.com/), or [Middle-earth Enterprises](https://www.middleearth.com/).
+>
+> **Advanced Builder 2.0** is a free community enhancement (modification) for *The Lord of the Rings: Return to Moria*™ that expands and enriches the long-term play experience of the game.
+>
+> *Thank you*, Mereak Firmaxe *and* TobiIchiro
+
+> [!WARNING]
+> **Back up your game and your worlds first.**
+> Advanced Builder 2.0 changes game files. Save a copy of your game and your worlds **before** you install anything.
+>
+> Recommended backup utility: **[Download Moria Manager](https://github.com/jbowensii/MoriaManager/releases/latest/download/MoriaManager.exe)**. Free and open-source (MIT), always the latest release ([source on GitHub](https://github.com/jbowensii/MoriaManager)).
+>
+> **Expect a Windows warning.** Moria Manager is signed with a personal code-signing certificate, not a corporate one, so Windows may flag it as an unrecognised app. To be sure before you run it, open the file's *Properties* → *Digital Signatures* tab: the certificate is there, and it is genuine.
+
+<h2 align="center">The Reclamation of Khazad-dûm</h2>
+<p align="center"><i>A Kingdom Reborn</i></p>
+
+Though the great adventures of *The Lord of the Rings: Return to Moria* may draw to a close, the work of the Dwarves is far from finished! Many among Durin's folk choose to remain within the ancient halls of Khazad-dûm, dedicating their strength, skill, and craftsmanship to the restoration of our ancestral kingdom. For there is much yet to be done before the long-awaited return of Lord Durin, and no true Dwarf would leave such worthy work unfinished!
+
+Here, the possibilities for building and crafting extend far beyond those encountered during the original adventure. With thousands of choices in materials, designs, and craftsmanship, our kin may raise magnificent halls, restore forgotten strongholds, and fashion wonders worthy of the greatest Dwarven kingdoms of old.
+
+Yet our work is not confined to hammer and anvil! Brave Dwarves continue to delve into the forgotten depths of Khazad-dûm, exploring ancient passages and uncovering secrets long buried beneath the mountains. The Orc scourge must be driven from our ancestral halls, forced ever farther into the wilderness, until the mountains once again belong to Durin's folk.
+
+Beyond the great halls, our efforts turn toward exploring the mountains, mining precious metals, establishing trade, and raising mighty monuments to honor the legacy of our people. Every stone laid, every forge rekindled, and every hall reclaimed brings us one step closer to restoring the glory of Khazad-dûm.
+
+For we are Dwarves, and these mountains are our home! Let the hammers ring, let the forges burn, and let the halls of our fathers echo once more with the sounds of Dwarven industry! For Khazad-dûm! For Durin! And for the glory of the Dwarves!
+
+---
+
 Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a much larger build menu, ready-made buildings, a goat companion, new world types and three new settings tabs: **Tweaks**, **Buffs** and **Cheats**. TobiIchiro's (Tobi's) content is built in.
 
 It is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.com/jbowensii/MoriaAdvancedBuilder).
@@ -41,7 +72,6 @@ This repository holds the documentation and the installer downloads. The mod's s
   - [Ready-made buildings](#ready-made-buildings)
   - [Tobi's content](#tobis-content)
   - [Goat companion](#goat-companion)
-  - [Fishing](#fishing)
   - [New world types](#new-world-types)
   - [Storage and inventory](#storage-and-inventory)
   - [Crafting, trade, mining and loot](#crafting-trade-mining-and-loot)
@@ -170,20 +200,6 @@ TobiIchiro's content is part of the mod. You do not install his mods separately,
 - **Goat Outfit** picks its look: Default, Porter, Porter B or Chest. *Player.*
 - **Goat Stable Inventory Listed while Storing** lists what goes into the stable when you store the goat. *Player.*
 
-### Fishing
-
-Tobi's fishing expansion (fishing piers, the **Fishing Stool** and seafood) is included, but it is locked.
-
-> [!NOTE]
-> Fishing needs a licence file from TobiIchiro. Without it, the fishing pieces and recipes stay hidden. The rest of the mod works without one.
->
-> **Where the licence file goes:** put `AB2_Fishing.license` in your save-games folder, next to your worlds. Type the path into the File Explorer address bar:
->
-> - Epic: `%LOCALAPPDATA%\Moria\Saved\SaveGamesEpic`
-> - Steam: `%LOCALAPPDATA%\Moria\Saved\SaveGamesSteam`
->
-> Game updates, mod updates and uninstalling the mod do not touch that folder, so you place the file once. The licence is personal: do not share it.
-
 ### New world types
 
 Two new world types appear next to Campaign and Sandbox when you create a world.
@@ -191,7 +207,9 @@ Two new world types appear next to Campaign and Sandbox when you create a world.
 | World type | What it is |
 |---|---|
 | **Bundushathûr** | The Campaign with new areas: Cloudyhead, the Dwarven Workshops and wild drakes. |
-| **Legacy** | The Sandbox with the same new areas. |
+| **Legacy**\* | The Sandbox with the same new areas. |
+
+\* *You must own all the DLC packs for the game to create or join a Legacy world.*
 
 These worlds are single player only for now: friends cannot join them yet. A world made this way needs AB2 to load.
 
