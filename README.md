@@ -1,4 +1,6 @@
-<!-- Project emblem placeholder: add the Builders' Guild emblem image here when it is ready. -->
+<p align="center">
+  <a href="https://linktr.ee/spezial_k"><img src="assets/builders-guild-emblem-large.png" alt="Builders' Guild emblem by Special K" width="200"></a>
+</p>
 
 <h1 align="center">Moria Advanced Builder 2</h1>
 
@@ -51,6 +53,18 @@ Beyond the great halls, our efforts turn toward exploring the mountains, mining 
 
 For we are Dwarves, and these mountains are our home! Let the hammers ring, let the forges burn, and let the halls of our fathers echo once more with the sounds of Dwarven industry! For Khazad-dûm! For Durin! And for the glory of the Dwarves!
 
+## Get the game
+
+Advanced Builder 2.0 needs your own copy of *The Lord of the Rings: Return to Moria*™. The DLC packs are sold on the same store pages.
+
+<p align="center">
+  <a href="https://store.steampowered.com/app/2933130/The_Lord_of_the_Rings_Return_to_Moria/"><img alt="Buy on Steam" src="https://img.shields.io/badge/Buy%20on-Steam-1b2838?style=for-the-badge&logo=steam&logoColor=white"></a>
+  &nbsp;
+  <a href="https://store.epicgames.com/en-US/p/the-lord-of-the-rings-return-to-moria-f01344"><img alt="Buy on Epic Games Store" src="https://img.shields.io/badge/Buy%20on-Epic%20Games-313131?style=for-the-badge&logo=epicgames&logoColor=white"></a>
+  &nbsp;
+  <a href="https://www.returntomoria.com/buynow"><img alt="All stores and editions" src="https://img.shields.io/badge/All%20stores-returntomoria.com-b8860b?style=for-the-badge"></a>
+</p>
+
 ---
 
 Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a much larger build menu, ready-made buildings, a goat companion, new world types and three new settings tabs: **Tweaks**, **Buffs** and **Cheats**. TobiIchiro's (Tobi's) content is built in.
@@ -64,6 +78,7 @@ This repository holds the documentation and the installer downloads. The mod's s
 
 ## Contents
 
+- [Get the game](#get-the-game)
 - [Download and install](#download-and-install)
 - [Windows warning: check the publisher](#windows-warning-check-the-publisher)
 - [Features](#features)
@@ -365,3 +380,21 @@ The full list, with every name from the in-game credits, is in [docs/credits.md]
 *The Lord of the Rings: Return to Moria* and its assets belong to their owners. Third-party art and assets are credited in [docs/credits.md](docs/credits.md) and stay under their own terms.
 
 This is an unofficial fan-made mod. It is not affiliated with or endorsed by the game's developer or publisher.
+
+---
+
+<p align="center">
+  <a href="https://www.returntomoria.com/"><img src="assets/return-to-moria.png" alt="The Lord of the Rings: Return to Moria" height="60"></a>
+</p>
+<p align="center">
+  <a href="https://northbeachgames.com/"><img src="assets/north-beach-games.png" alt="North Beach Games" height="60"></a>
+  <a href="https://www.freerangegames.com/"><img src="assets/free-range-games.png" alt="Free Range Games" height="60"></a>
+  <a href="https://www.middleearth.com/"><img src="assets/middle-earth-enterprises.png" alt="Middle-earth Enterprises" height="60"></a>
+  &nbsp;&nbsp;
+  <a href="https://linktr.ee/spezial_k"><img src="assets/mereak-coin.png" alt="Adventures of Mereak Firmaxe coin by Special K" height="60"></a>
+  <a href="https://linktr.ee/spezial_k"><img src="assets/clan-firmaxe-crest.png" alt="Clan Firmaxe crest by Special K" height="60"></a>
+  <a href="https://linktr.ee/spezial_k"><img src="assets/builders-guild-emblem.png" alt="Builders' Guild emblem by Special K" height="60"></a>
+</p>
+<p align="center">
+  <sub>The game and company logos belong to their owners and are shown only to point to them. This project is fan-made and unofficial. Coin, crest and emblem artwork by <a href="https://linktr.ee/spezial_k">Special K</a>.</sub>
+</p>
