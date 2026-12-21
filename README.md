@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Beta build 0.9.101" src="https://img.shields.io/badge/beta-0.9.101-orange">
+  <img alt="Beta build 0.9.102" src="https://img.shields.io/badge/beta-0.9.102-orange">
   <img alt="Platforms: Epic, Steam, Dedicated server" src="https://img.shields.io/badge/platforms-Epic%20%7C%20Steam%20%7C%20Dedicated%20server-blue">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
 </p>
@@ -17,7 +17,7 @@
 <p align="center">
   <a href="../../releases"><b>Download</b></a> ·
   <a href="docs/install.md">Install guide</a> ·
-  <a href="docs/release-notes/0.9.101.md">Release notes</a> ·
+  <a href="docs/release-notes/0.9.102.md">Release notes</a> ·
   <a href="docs/credits.md">Credits</a> ·
   <a href="../../issues">Report a problem</a>
 </p>
@@ -72,7 +72,7 @@ Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a 
 It is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.com/jbowensii/MoriaAdvancedBuilder).
 
 > [!NOTE]
-> **This is a beta.** The current build is **0.9.101**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/0.9.101.md) list the known issues.
+> **This is a beta.** The current build is **0.9.102**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/0.9.102.md) list the known issues.
 
 This repository holds the documentation and the installer downloads. The mod's source code is not published here.
 
@@ -102,7 +102,7 @@ This repository holds the documentation and the installer downloads. The mod's s
 
 ## Download and install
 
-1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v0.9.101_BETA.exe`.
+1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v0.9.102_BETA.exe`.
 2. Close the game. Setup will not install while the game is running.
 3. Run the installer. Windows may show a warning first: see [Windows warning](#windows-warning-check-the-publisher) below.
 4. On the **Game Location** page, pick **Steam** or **Epic Games Store**. Setup finds the game for you.
@@ -355,11 +355,11 @@ Most of these translations were made by machine and have not been checked by a n
 
 Open an issue on this repository's [Issues](../../issues) page. Please include:
 
-- the build number (for example 0.9.101), and whether you play on Epic, Steam or a server;
+- the build number (for example 0.9.102), and whether you play on Epic, Steam or a server;
 - what you did and what happened;
 - for a crash, the game's log folder: `%LOCALAPPDATA%\Moria\Saved\Logs`.
 
-Check the known issues in the [release notes](docs/release-notes/0.9.101.md) first.
+Check the known issues in the [release notes](docs/release-notes/0.9.102.md) first.
 
 ## Credits
 
