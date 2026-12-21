@@ -1,37 +1,315 @@
-# Moria Advanced Builder 2
+<!-- Project emblem placeholder: add the Builders' Guild emblem image here when it is ready. -->
 
-A building and quality-of-life mod for *The Lord of the Rings: Return to Moria*.
+<h1 align="center">Moria Advanced Builder 2</h1>
 
-**Status: beta.** The current beta build is **0.9.100**. Expect rough edges, and please test in a world named "test" before you use the mod in a world you care about.
+<p align="center">
+  <b>Build bigger, tidy up faster and tune the game your way in <i>The Lord of the Rings: Return to Moria</i>.</b>
+</p>
 
-Advanced Builder 2 is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.com/jbowensii/MoriaAdvancedBuilder). It is rebuilt as a normal game content mod with a small helper file, and it includes TobiIchiro's (Toby's) content.
+<p align="center">
+  <img alt="Beta build 0.9.100" src="https://img.shields.io/badge/beta-0.9.100-orange">
+  <img alt="Platforms: Epic, Steam, Dedicated server" src="https://img.shields.io/badge/platforms-Epic%20%7C%20Steam%20%7C%20Dedicated%20server-blue">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
+</p>
 
-This repository holds the **documentation and the installer downloads**. The mod's source code is kept elsewhere and is not published here.
+<p align="center">
+  <a href="../../releases"><b>Download</b></a> ·
+  <a href="docs/install.md">Install guide</a> ·
+  <a href="docs/release-notes/0.9.100.md">Release notes</a> ·
+  <a href="docs/credits.md">Credits</a> ·
+  <a href="../../issues">Report a problem</a>
+</p>
 
-## What it does
+---
 
-- **Advanced Build Menu.** Thousands of extra build pieces, sorted into tabs: walls, floors, stairs, trims, columns, arches, furniture, decor and more, in stone, granite, marble, wood and other materials.
-- **Ready-made buildings.** Buildings that ship with the mod appear in a Load list, and you can save your own.
-- **Settings.** Tweaks and cheats in the game's own settings screen. On a server, the server owner's settings apply to everyone.
-- **Toby's content.** Pieces, items and recipes from TobiIchiro's mods are built in.
-- **Works on all three:** the Epic client, the Steam client and the dedicated server.
+Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a much larger build menu, ready-made buildings, a goat companion, new world types and three new settings tabs: **Tweaks**, **Buffs** and **Cheats**. TobiIchiro's (Toby's) content is built in.
 
-The release notes for each build list what was added, changed and fixed, and what is known to be broken.
+It is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.com/jbowensii/MoriaAdvancedBuilder).
+
+> [!NOTE]
+> **This is a beta.** The current build is **0.9.100**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/0.9.100.md) list the known issues.
+
+This repository holds the documentation and the installer downloads. The mod's source code is not published here.
+
+## Contents
+
+- [Download and install](#download-and-install)
+- [Windows warning: check the publisher](#windows-warning-check-the-publisher)
+- [Features](#features)
+  - [Who controls a setting](#who-controls-a-setting)
+  - [Building](#building)
+  - [Ready-made buildings](#ready-made-buildings)
+  - [Toby's content](#tobys-content)
+  - [Goat companion](#goat-companion)
+  - [Fishing](#fishing)
+  - [New world types](#new-world-types)
+  - [Storage and inventory](#storage-and-inventory)
+  - [Crafting, trade, mining and loot](#crafting-trade-mining-and-loot)
+  - [Dwarves and enemies](#dwarves-and-enemies)
+  - [Screen, map and keys](#screen-map-and-keys)
+  - [Cheats](#cheats)
+  - [Buffs](#buffs)
+  - [Dedicated servers](#dedicated-servers)
+  - [Languages](#languages)
+- [Reporting a problem](#reporting-a-problem)
+- [Credits](#credits)
+- [License](#license)
 
 ## Download and install
 
-1. Download the installer for the latest build from the [Releases](../../releases) page.
-2. Close the game.
-3. Run the installer and pick your store (Epic or Steam). If Setup cannot find your game, choose the game folder by hand.
-4. Start the game. Test first in a world named "test".
+1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v0.9.100_BETA.exe`.
+2. Close the game. Setup will not install while the game is running.
+3. Run the installer. Windows may show a warning first: see [Windows warning](#windows-warning-check-the-publisher) below.
+4. On the **Game Location** page, pick **Steam** or **Epic Games Store**. Setup finds the game for you.
+5. If Setup cannot find your game, pick **Custom location** and use **Browse** to choose the game folder.
+6. Finish Setup. At the end it asks if you want the dedicated server files. Answer No unless you run a server.
+7. Start the game. Create a world named "test" and try the mod there first.
 
-One installer covers Epic and Steam, and it is code-signed. More detail: [docs/install.md](docs/install.md).
+One installer covers Epic and Steam. Updating, uninstalling and server details are in the [install guide](docs/install.md).
 
-**Playing on a server:** your game and the server must be on the same build of the mod.
+**Playing on a server:** your game and the server must run the same build of the mod. If they differ, the mod's features are switched off on that server.
 
-## Release notes
+## Windows warning: check the publisher
 
-- [0.9.100 (first beta)](docs/release-notes/0.9.100.md)
+> [!WARNING]
+> The installer is code-signed. Even so, your browser or Windows SmartScreen may say the file "is not commonly downloaded", or show "Windows protected your PC". This happens because the file is new and few people have downloaded it yet. It does not mean the signature is bad.
+>
+> Before you run it, check who signed it. The publisher must be exactly:
+>
+> **John B Owens II**
+>
+> That is my name on the code-signing certificate. Mereak Firmaxe is the name I use as a mod author.
+
+How to check:
+
+- **In the SmartScreen box:** choose **More info**. The publisher is shown there.
+- **In File Explorer:** right-click the installer, choose **Properties**, then open the **Digital Signatures** tab.
+
+If the publisher is missing, or it is a different name, do not run the file. Delete it and download it again, only from this repository's [Releases](../../releases) page.
+
+## Features
+
+### Who controls a setting
+
+AB2 adds three tabs to the game's own Settings screen: **Tweaks**, **Buffs** and **Cheats**. Each setting belongs to one of two groups.
+
+| Marked | Meaning |
+|---|---|
+| **Player** | Your own choice. It follows you, also on someone else's server. |
+| **Server owner** | The host or the dedicated server's owner decides, and the choice applies to everyone in that world. Joined players can see these settings but cannot change them. In single player you are the owner. |
+
+Each of the three tabs has a **Reset to Base Game Defaults** button. Almost everything is off or at the game's own value until you change it.
+
+### Building
+
+**Advanced Build Menu.** The build menu is rebuilt with category tabs down the left side.
+
+- About 3,000 build pieces in 24 tabs: the game's own pieces, Toby's pieces and about 1,900 new pieces made for this mod.
+- Tabs include Stone, Granite, Sandstone, Marble, five kinds of wood, Granite City, Marble City, Ancient City, Furniture, Décor, Fabric, Lighting, Trophies, Farming, Monuments, Machinery, Scaffolding and Foundations.
+- Prefer the game's own menu? Set **Build Menu** to Original (Tweaks > Building). *Player.*
+
+**Placement tools.** Every key can be changed in the game's Key Mapping screen.
+
+| Tool | Default key | What it does |
+|---|---|---|
+| Rotate Construction (Pitch / Roll) | <kbd>T</kbd> / <kbd>Y</kbd>, <kbd>Ctrl</kbd>+<kbd>T</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd> to reverse | Tilts a piece before you place it. |
+| Quick Rotate | <kbd>F9</kbd> | Turns the piece by the current rotation step. |
+| Quick Change Step | <kbd>Ctrl</kbd>+<kbd>F9</kbd> | A slider to set the rotation step, 1 to 90 degrees. |
+| Snap Toggle | <kbd>[</kbd> | Turns snapping off and on for free placement. |
+| Integrity Check | <kbd>Numpad /</kbd> | Reports weak and critical pieces near you. |
+| Target Object | <kbd>]</kbd> | Shows what you aim at and how stable it is. |
+| Duplicate Target | <kbd>Shift</kbd>+<kbd>]</kbd> | Picks the aimed piece so you can build another. |
+| Quick Build 1 to 8 | <kbd>F1</kbd> to <kbd>F8</kbd> | Eight slots for your favorite pieces. <kbd>Ctrl</kbd>+<kbd>F1</kbd> to <kbd>F8</kbd> saves the current piece to a slot. |
+| Enable Wider Building View | <kbd>Home</kbd> | Pulls the camera back while you place a piece. |
+| Toggle Advanced Builder | <kbd>=</kbd> | Turns the builder tools and their on-screen display off and on. |
+
+**Building settings** (Tweaks > Building, unless noted)
+
+| Setting | Who | What it does |
+|---|---|---|
+| Build Rotation Step (degrees) | Player | The rotation step you start with. |
+| Wider Building View, Build Camera Distance (farther) | Player | A wider camera while placing, and how far back it sits. |
+| Micro Adjust Building Pieces | Server owner | Allows or blocks tilting pieces. On by default. |
+| Hearth-Free Building | Server owner | Build without a hearth nearby: Off, Selected items or All items. |
+| Ignore Build Stability | Server owner | Pieces can reach much farther from their supports. |
+| Instant Monuments | Server owner | Monuments skip the waiting time between stages. |
+| More Monuments | Server owner | After all 7 monuments are built, place extra copies of the buildable ones. |
+| No Cost Building (Cheats) | Server owner | Build without materials. |
+| Manage World Scenery (Experimental) (Cheats) | Server owner | Identify, remove and restore scenery such as walls, pillars, fences and clutter with <kbd>Numpad 1</kbd>, <kbd>2</kbd> and <kbd>3</kbd>. |
+
+Many props also snap together now, such as fences, ladders, rope barriers, frames and trims. Snapping is still being tested: please report any piece that will not snap.
+
+### Ready-made buildings
+
+Build a whole building in one go, or save your own.
+
+- Turn on **Schematic Molds** (Tweaks > Building). *Server owner; off by default; needs a game restart.*
+- This adds **Construction Sites** to the build menu, in sizes from 3 m to 20 m.
+- Use a site to open its menu: **Load**, **Save**, **Add Schematic** and **Destroy**.
+- **Load** shows a preview that you move and rotate, then builds it. The installer ships 122 ready-made buildings for the Load list.
+- **Save** stores everything built inside the site's red box under a name you choose.
+- **Add Schematic** adds a building file (`.mold`) that someone shared with you.
+- A loaded building is a copy. Its pieces are not refunded, and only the player who loads it sees it.
+
+### Toby's content
+
+TobiIchiro's content is part of the mod. You do not install his mods separately, and you should not install them alongside AB2.
+
+- New building pieces: doors, lamps, signs, banners, rugs, furniture and more.
+- New items: legendary weapons, armor, tools, ingots and armor dyes.
+- New and improved crafting stations, and camps you can build.
+- Runes can go on bows, crossbows, arrows, bolts and shields.
+- **Arachnophobia (no spiders)** (Tweaks > General): lizards take the place of the spiders. *Server owner; needs a game restart.*
+
+### Goat companion
+
+- A goat that follows you and carries your bags.
+- Look at the goat and press <kbd>E</kbd> for its menu: **Open**, **Follow**, **Stay**, **Dismiss** and **Rename**.
+- The **Goat Bell** calls the goat and sends it away.
+- The goat has its own **Goat Stable** with bag slots and **Goat Masterwork Slots**.
+- **Goat Outfit** picks its look: Default, Porter, Porter B or Chest. *Player.*
+- **Goat Stable Inventory Listed while Storing** lists what goes into the stable when you store the goat. *Player.*
+
+### Fishing
+
+Toby's fishing expansion (fishing piers, the **Fishing Stool** and seafood) is included, but it is locked.
+
+> [!NOTE]
+> Fishing needs a licence file from TobiIchiro. Without it, the fishing pieces and recipes stay hidden. The rest of the mod works without one.
+
+### New world types
+
+Two new world types appear next to Campaign and Sandbox when you create a world.
+
+| World type | What it is |
+|---|---|
+| **Bundushathûr** | The Campaign with new areas: Cloudyhead, the Dwarven Workshops and wild drakes. |
+| **Legacy** | The Sandbox with the same new areas. |
+
+These worlds are single player only for now: friends cannot join them yet. A world made this way needs AB2 to load.
+
+### Storage and inventory
+
+Tweaks > Storage. All of these are *Server owner* settings.
+
+| Setting | What it does |
+|---|---|
+| Material Stack Size | Stacks of 99, 999 or 9999. |
+| Pallet Size | Built pallets hold 2, 4 or 10 times as much, or as much as the stack size. |
+| Maximum Container Storage Capacity | Chests become 8x8, and adventurer's packs 9 rows high. |
+| Epic Items in Any Slot | Epic items fit in any chest, inventory or pack, and you can carry more than one. |
+| Packs allowed in Containers | Adventurer's packs fit in chests, your inventory and other packs. |
+| Automatic Storage Management | Adds a **Store All** button to chest screens. It moves your items into nearby chests and pallets that already hold the same kind of item. |
+| Automatic Store Configuration, Automatic Store Items Radius | What Store All moves (materials only, or all matching items) and how far it reaches (5 to 30 meters). |
+| Collect Loose Items into Resource Caches | Loose items in the world, also ones stuck in walls, go into the Resource Cache of their area. |
+| Allow Trash Item | An inventory slot that destroys an item dropped on it. |
+| Allow Replenish Item | An inventory slot that refills an item dropped on it. |
+| Allow Disenchant | An inventory slot that removes the magical effects from an item. |
+| Allow Backpack Deletion | Which backpacks the Trash slot may delete: No, Empty only or Full (items destroyed). |
+
+Always on, no setting:
+
+- **Stack Split.** <kbd>Alt</kbd>+<kbd>Shift</kbd>+click a stack to split it with a slider.
+- **Full Stack Transfer.** Moving a stack onto another moves the whole stack.
+
+### Crafting, trade, mining and loot
+
+| Setting | Who | What it does |
+|---|---|---|
+| Auto Collect Ingots | Server owner | Finished items in a crafting station go into the pack of a player standing within 5, 10 or 20 meters. |
+| Convert Materials | Server owner | Adds 13 conversion recipes, such as Stone to Granite and Scrap to Iron Ingot. |
+| Remember Last Crafted Item | Player | The crafting screen stays on the recipe you picked. |
+| Instant Crafting (Cheats) | Server owner | Crafting takes almost no time. |
+| Earlier Elven Farmbox | Server owner | The Elven Farmbox uses earlier, cheaper materials. |
+| Trade Goods Will Stack | Server owner | Trade goods stack up to 100. |
+| Trade Goods Value | Server owner | Trade value times 2, 3, 5 or 10. |
+| Arrizite from Salt | Server owner | Mining salt can also give Arrizite. |
+| Bonus Mining Yield (Cheats) | Server owner | More ore or stone from each mined block. |
+| Loot Drop Chance, Bonus Loot (Cheats) | Server owner | Raises the chance of loot drops, and how much a drop can give. |
+| Armor Adjustments | Server owner | Damage Protection, Damage Reduction and Durability. |
+| Tool Adjustments | Server owner | Carve Hits, Durability, Energy Cost and Stamina Cost. |
+| Weapon Adjustments | Server owner | Damage, Durability and Speed. |
+
+### Dwarves and enemies
+
+| Setting | Who | What it does |
+|---|---|---|
+| Max NPCs per Delving, Max NPCs in the World | Server owner | More settlement dwarves. |
+| Endless Recruits | Server owner | Keeps recruits coming when you already have many dwarves. |
+| NPC Dwarf Climbing | Server owner | Settlement dwarves climb or jump onto ledges to reach their bed or work spot. On by default. |
+| NPC Door Fix | Server owner | Dwarves open and close doors more reliably. |
+| NPC Bed Close Enough, NPC Bed Loop Recovery | Server owner | Help dwarves get into bed instead of standing next to it. |
+| NPC Goal Snap, NPC Partial Path Check, NPC Safe Unstuck, NPC Station Path Check | Server owner | Help dwarves that get stuck or cannot reach their goal. |
+| Orc Climbing, Enemy Climbing Difficulty | Server owner | Orcs, goblins and uruks climb ledges, on the difficulties you choose. They still cannot open doors. |
+| Peaceful Mode | Server owner | No new enemies spawn. |
+| Enable Enemy Health Bar | Player | A health bar over enemies, with options for color, names, numbers, size, distance and how many bars show. |
+
+### Screen, map and keys
+
+| Setting or key | Who | What it does |
+|---|---|---|
+| Action Bar | Player | Off, Auto-hide or Hidden. |
+| Minimap: Display | Player | Normal, Unobscured (keeps working in the deepest areas) or Hidden. |
+| Minimap: Zoom Step | Player | Zoom the minimap with <kbd>Page Up</kbd>, <kbd>Page Down</kbd> and <kbd>End</kbd>. |
+| Minimap: Current Level Only | Player | Shows only the level you stand on. |
+| First Person Perspective | Player | Play in first person. |
+| Hide Chat Window | Player | Hides the chat window. On by default. |
+| Hide Material Requirements | Player | Hides the material requirements. |
+| Hide Character Backpacks | Player | Off, Mine or Everyone. |
+| Fast Resurrection | Player | A much shorter wake-up after you respawn. |
+| Unlimited Singing | Server owner | No waiting between songs, and song buffs can run together. |
+| Sing (random song) | Player | <kbd>;</kbd> starts or stops a song. |
+| Where Am I | Player | <kbd>Insert</kbd> shows your zone, room, biome and nearest building. |
+| Save Game | Player | <kbd>F12</kbd> saves the game. On a server, the owner allows it with **Allow Players to Save the Game**. On by default. |
+
+Also:
+
+- The world history list on the Join screen gets a button to remove an old entry. The world itself is not deleted.
+- The start screen shows the AB2 version under the game's own version, so you can check which build you have.
+- Gamepad bindings exist (hold LB and RB together), but gamepad play has not been tested yet.
+
+### Cheats
+
+Cheats are off until someone turns them on.
+
+| Setting or action | Who | What it does |
+|---|---|---|
+| Flying Dwarf | Server owner allows it | Fly with <kbd>Ctrl</kbd>+<kbd>/</kbd>. |
+| No Collision (Flying) | Player | Fly through things. |
+| Invisible Dwarf | Player | <kbd>/</kbd> hides your dwarf. |
+| Move Speed, Jump Height (Tweaks > Movement) | Player | 2, 3 or 5 times the game's value. |
+| Boots of Speed (Movement Boost) | Player | A movement boost. |
+| No Fall Damage | Player | Falling does not hurt. |
+| Ring of Power (Invulnerability) | Player | Your dwarf cannot be hurt. |
+| Shadow Immunity | Player | Immunity to shadow. |
+| Allow Reveal Map, Reveal Map | Server owner allows it | The Reveal Map button reveals the whole map of the world. Allowed by default. |
+| Unlock All Recipes | Action | Learns every recipe in the world. Cannot be undone. |
+| Unlock Wardrobe | Action | Unlocks the wardrobe looks you could otherwise pay for in game. DLC looks are not included. |
+| Skip Tutorial | Action | Marks every tutorial complete for your dwarf. |
+| Trigger an Earthquake | Host or single player | Ground, ore and rock you dug out come back, except inside or near your hearths. Back up your world first. |
+
+### Buffs
+
+The Buffs tab switches 23 buffs on for your own dwarf. *Player.*
+
+- **Combat:** Damage Boost, Damage Reduction, Free Dodge, Free Sprint, Stamina Boost.
+- **Meals:** Breakfast, Second Breakfast, Lunch, Dinner, Evening Ale.
+- **Others:** Cold Immunity, Defense, Defensive, Energy, Health, Health Regen, No Hunger, Poison Immunity, Stamina, Strength, Swiftness, Vitality, Warmth Buff.
+- **Clear All Buffs** turns them all off.
+
+### Dedicated servers
+
+- AB2 works on the Epic client, the Steam client and the dedicated server.
+- The installer can put the server files in a folder on your Desktop, with a README that says where each file goes.
+- The server owner's settings live in one text file on the server, `ab2_server_settings.txt`, and apply to every player.
+- Extra server options: unlock all recipes once per world, trigger an earthquake once, and make earthquakes regrow the world outside hearth areas.
+- Every player must run the same build of the mod as the server.
+
+### Languages
+
+AB2's own text is translated into 8 languages besides English: German, Spanish, French, Italian, Japanese, Korean, Portuguese (Brazil) and Simplified Chinese. The game picks the language by itself.
+
+Most of these translations were made by machine and have not been checked by a native speaker. Corrections are welcome.
 
 ## Reporting a problem
 
@@ -41,8 +319,24 @@ Open an issue on this repository's [Issues](../../issues) page. Please include:
 - what you did and what happened;
 - for a crash, the game's log folder: `%LOCALAPPDATA%\Moria\Saved\Logs`.
 
+Check the known issues in the [release notes](docs/release-notes/0.9.100.md) first.
+
 ## Credits
 
-See [docs/credits.md](docs/credits.md).
+- **Mereak Firmaxe**: creator.
+- **[TobiIchiro](https://github.com/TobiIchiro)** (Toby): co-creator and contributor. His content is built into the mod.
+- **Princess Мяу**: French translation.
+- **Narknon**: mod technical genius.
+- **[Special K](https://linktr.ee/spezial_k)**: the Builders' Guild emblem (the installer and app icon) and many of the sign and banner graphics.
+- **Goat Bell icon:** "Gold hand bell illustration, wooden handle" © [Christos Georghiou](https://www.dreamstime.com/krisdog_info) | Dreamstime.com (ID 35915058).
+- **Nexus Mods authors:** many settings started as ideas from other Return to Moria mods. Thank you to all of them.
 
-*The Lord of the Rings: Return to Moria* is the property of its owners. This is an unofficial fan-made mod and is not affiliated with or endorsed by the game's developer or publisher.
+The full list, with every name from the in-game credits, is in [docs/credits.md](docs/credits.md).
+
+## License
+
+[MIT](LICENSE). The license covers the mod's own work and this documentation.
+
+*The Lord of the Rings: Return to Moria* and its assets belong to their owners. Third-party art and assets are credited in [docs/credits.md](docs/credits.md) and stay under their own terms.
+
+This is an unofficial fan-made mod. It is not affiliated with or endorsed by the game's developer or publisher.
