@@ -43,7 +43,7 @@ One installer covers Epic and Steam.
 - **Test first.** Create a world named "test" and try the mod there before you open a world you care about.
 - **Check it worked.** The start screen shows the Advanced Builder 2 version under the game's own version. The Settings screen has three new tabs: Tweaks, Buffs and Cheats.
 - **Ready-made buildings.** Installing replaces everything in the game's `ab2\molds` folder, which holds the buildings that ship with the mod. Your own saved buildings are kept in a separate folder and are not touched.
-- **Other mods.** Advanced Builder 2 is not tested together with other mods. Toby's content is already built in, so do not install his mods as well.
+- **Other mods.** Advanced Builder 2 is not tested together with other mods. Tobi's content is already built in, so do not install his mods as well.
 - **Game version.** Setup checks that your game is a version the mod supports, and stops if it is not.
 
 ## Update

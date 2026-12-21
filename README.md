@@ -22,7 +22,7 @@
 
 ---
 
-Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a much larger build menu, ready-made buildings, a goat companion, new world types and three new settings tabs: **Tweaks**, **Buffs** and **Cheats**. TobiIchiro's (Toby's) content is built in.
+Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a much larger build menu, ready-made buildings, a goat companion, new world types and three new settings tabs: **Tweaks**, **Buffs** and **Cheats**. TobiIchiro's (Tobi's) content is built in.
 
 It is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.com/jbowensii/MoriaAdvancedBuilder).
 
@@ -39,7 +39,7 @@ This repository holds the documentation and the installer downloads. The mod's s
   - [Who controls a setting](#who-controls-a-setting)
   - [Building](#building)
   - [Ready-made buildings](#ready-made-buildings)
-  - [Toby's content](#tobys-content)
+  - [Tobi's content](#tobis-content)
   - [Goat companion](#goat-companion)
   - [Fishing](#fishing)
   - [New world types](#new-world-types)
@@ -104,7 +104,7 @@ Each of the three tabs has a **Reset to Base Game Defaults** button. Almost ever
 
 **Advanced Build Menu.** The build menu is rebuilt with category tabs down the left side.
 
-- About 3,000 build pieces in 24 tabs: the game's own pieces, Toby's pieces and about 1,900 new pieces made for this mod.
+- About 3,000 build pieces in 24 tabs: the game's own pieces, Tobi's pieces and about 1,900 new pieces made for this mod.
 - Tabs include Stone, Granite, Sandstone, Marble, five kinds of wood, Granite City, Marble City, Ancient City, Furniture, Décor, Fabric, Lighting, Trophies, Farming, Monuments, Machinery, Scaffolding and Foundations.
 - Prefer the game's own menu? Set **Build Menu** to Original (Tweaks > Building). *Player.*
 
@@ -151,7 +151,7 @@ Build a whole building in one go, or save your own.
 - **Add Schematic** adds a building file (`.mold`) that someone shared with you.
 - A loaded building is a copy. Its pieces are not refunded, and only the player who loads it sees it.
 
-### Toby's content
+### Tobi's content
 
 TobiIchiro's content is part of the mod. You do not install his mods separately, and you should not install them alongside AB2.
 
@@ -172,7 +172,7 @@ TobiIchiro's content is part of the mod. You do not install his mods separately,
 
 ### Fishing
 
-Toby's fishing expansion (fishing piers, the **Fishing Stool** and seafood) is included, but it is locked.
+Tobi's fishing expansion (fishing piers, the **Fishing Stool** and seafood) is included, but it is locked.
 
 > [!NOTE]
 > Fishing needs a licence file from TobiIchiro. Without it, the fishing pieces and recipes stay hidden. The rest of the mod works without one.
@@ -324,7 +324,7 @@ Check the known issues in the [release notes](docs/release-notes/0.9.101.md) fir
 ## Credits
 
 - **Mereak Firmaxe**: creator.
-- **[TobiIchiro](https://github.com/TobiIchiro)** (Toby): co-creator and contributor. His content is built into the mod.
+- **[TobiIchiro](https://github.com/TobiIchiro)** (Tobi): co-creator and contributor. His content is built into the mod.
 - **Princess Мяу**: French translation.
 - **Narknon**: mod technical genius.
 - **[Special K](https://linktr.ee/spezial_k)**: the Builders' Guild emblem (the installer and app icon) and many of the sign and banner graphics.

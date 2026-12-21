@@ -5,7 +5,7 @@ Moria Advanced Builder 2 exists because of many people. Thank you all.
 - [In-game credits](#in-game-credits)
 - [Art](#art)
 - [Ideas from Nexus Mods](#ideas-from-nexus-mods)
-- [Credits carried over from Toby's mods](#credits-carried-over-from-tobys-mods)
+- [Credits carried over from Tobi's mods](#credits-carried-over-from-tobis-mods)
 - [The game](#the-game)
 
 ## In-game credits
@@ -15,7 +15,7 @@ This is the Advanced Builder 2 block from the game's own credits screen, in the 
 ### Advanced Builder Mod Creators
 
 - **Mereak Firmaxe**
-- **[TobiIchiro](https://github.com/TobiIchiro)** (Toby), co-creator and contributor. His content is built into the mod.
+- **[TobiIchiro](https://github.com/TobiIchiro)** (Tobi), co-creator and contributor. His content is built into the mod.
 
 ### Translation French
 
@@ -77,9 +77,9 @@ Advanced Builder 2's code is its own. These authors' mods inspired some of its s
 | Convert Materials | [ConvertRecipes](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/39) | TheLich |
 | Automatic Storage Management | [AutoStore](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/37) | TheLich |
 
-## Credits carried over from Toby's mods
+## Credits carried over from Tobi's mods
 
-Toby's content came with its own thanks and asset credits. They are kept here.
+Tobi's content came with its own thanks and asset credits. They are kept here.
 
 - EnvoyDan/drillbit: help with unpacking, repacking and fixing icons.
 - Mereak Firmaxe: found many blueprints and made many icons.
