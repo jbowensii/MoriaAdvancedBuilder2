@@ -373,6 +373,8 @@ Check the known issues in the [release notes](docs/release-notes/0.9.102.md) fir
 
 The full list, with every name from the in-game credits, is in [docs/credits.md](docs/credits.md).
 
+**Everyone credited:** Mereak Firmaxe, TobiIchiro, Princess Мяу, Narknon, Special K, Christos Georghiou, Delapouite, BestDanielNet, Bibbizz, bronek0190, Chistix, DanielRas42, Deathmajesty, DelawarUA, Discrepancy, Dogmeeeet, EnvyOfMen, Gametism, Gimuri, GreenGorilla23, GreyPixelcz, Instanity, kenuaena, Kozary, mag2eck, momenaya, Neks512, nimrod888, Orbardeg, OtamanKR, Rawleenc, Rizarttt, sqitey, stiffmeds, TheBasti82, TheLich, TheRareKiwi, Tiagorgon, Tristanace2, Vardigard, veekay, xengulai, zveryga5.
+
 ## License
 
 [MIT](LICENSE). The license covers the mod's own work and this documentation.
