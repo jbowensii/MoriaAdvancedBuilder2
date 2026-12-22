@@ -74,6 +74,16 @@ It is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.co
 > [!NOTE]
 > **This is a beta.** The current build is **0.9.102**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/0.9.102.md) list the known issues.
 
+> [!TIP]
+> **Next build, in testing: 0.9.104.** It is not on the Releases page yet; the download is still 0.9.102. What it changes:
+>
+> - A crash when leaving a world to the main menu is fixed (not yet confirmed in play).
+> - Build menu tabs no longer vanish after you switch between the Advanced and Original menus. A tab with no piece you can see is hidden.
+> - <kbd>Home</kbd> (Wider Building View) now also works in the game's normal building camera.
+> - Ready-made buildings: your own saved buildings get a **Delete** button on the Load page. The buildings that come with the mod move out of the game folder into a `Shipped` folder under `%LOCALAPPDATA%\Moria\Saved`.
+> - The installer shows a "please wait" page while it works.
+> - The Small Jar, Animal Fat and Leafy Floor Lamp icons are no longer black.
+
 This repository holds the documentation and the installer downloads. The mod's source code is not published here.
 
 ## Contents
