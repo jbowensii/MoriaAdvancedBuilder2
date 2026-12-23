@@ -27,7 +27,7 @@ This is the Advanced Builder 2 block from the game's own credits screen, in the 
 
 ### Signs, Banners and Emblem Art
 
-- [Special K](https://linktr.ee/spezial_k)
+- [Spezial_K](https://linktr.ee/spezial_k)
 
 ### Inspiration taken from mods on Nexus Mods
 
@@ -48,7 +48,7 @@ Thank you to these authors:
 
 ## Art
 
-- **Builders' Guild emblem, signs and banners.** The Builders' Guild emblem (the installer and app icon) and many of the sign and banner graphics are by the artist **Special K**: <https://linktr.ee/spezial_k>. Used with her permission.
+- **Builders' Guild emblem, signs and banners.** The Builders' Guild emblem (the installer and app icon) and many of the sign and banner graphics are by the artist **Spezial_K**: <https://linktr.ee/spezial_k>. Used with her permission.
 - **Goat Bell icon.** "Gold hand bell illustration, wooden handle" © Christos Georghiou | Dreamstime.com, Dreamstime ID 35915058. Artist page: <https://www.dreamstime.com/krisdog_info>.
 - **Inventory slot icons** (trash can, stack, sparkles) by Delapouite, from <https://game-icons.net>, under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 

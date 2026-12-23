@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://linktr.ee/spezial_k"><img src="assets/builders-guild-emblem-large.png" alt="Builders' Guild emblem by Special K" width="200"></a>
+  <a href="https://linktr.ee/spezial_k"><img src="assets/builders-guild-emblem-large.png" alt="Builders' Guild emblem by Spezial_K" width="200"></a>
 </p>
 
 <h1 align="center">Moria Advanced Builder 2</h1>
@@ -377,13 +377,13 @@ Check the known issues in the [release notes](docs/release-notes/0.9.102.md) fir
 - **[TobiIchiro](https://github.com/TobiIchiro)** (Tobi): co-creator and contributor. His content is built into the mod.
 - **Princess Мяу**: French translation.
 - **Narknon**: mod technical genius.
-- **[Special K](https://linktr.ee/spezial_k)**: the Builders' Guild emblem (the installer and app icon) and many of the sign and banner graphics.
+- **[Spezial_K](https://linktr.ee/spezial_k)**: the Builders' Guild emblem (the installer and app icon) and many of the sign and banner graphics.
 - **Goat Bell icon:** "Gold hand bell illustration, wooden handle" © [Christos Georghiou](https://www.dreamstime.com/krisdog_info) | Dreamstime.com (ID 35915058).
 - **Nexus Mods authors:** many settings started as ideas from other Return to Moria mods. Thank you to all of them.
 
 The full list, with every name from the in-game credits, is in [docs/credits.md](docs/credits.md).
 
-**Everyone credited:** Mereak Firmaxe, TobiIchiro, Princess Мяу, Narknon, Special K, Christos Georghiou, Delapouite, BestDanielNet, Bibbizz, bronek0190, Chistix, DanielRas42, Deathmajesty, DelawarUA, Discrepancy, Dogmeeeet, EnvyOfMen, Gametism, Gimuri, GreenGorilla23, GreyPixelcz, Instanity, kenuaena, Kozary, mag2eck, momenaya, Neks512, nimrod888, Orbardeg, OtamanKR, Rawleenc, Rizarttt, sqitey, stiffmeds, TheBasti82, TheLich, TheRareKiwi, Tiagorgon, Tristanace2, Vardigard, veekay, xengulai, zveryga5.
+**Everyone credited:** Mereak Firmaxe, TobiIchiro, Princess Мяу, Narknon, Spezial_K, Christos Georghiou, Delapouite, BestDanielNet, Bibbizz, bronek0190, Chistix, DanielRas42, Deathmajesty, DelawarUA, Discrepancy, Dogmeeeet, EnvyOfMen, Gametism, Gimuri, GreenGorilla23, GreyPixelcz, Instanity, kenuaena, Kozary, mag2eck, momenaya, Neks512, nimrod888, Orbardeg, OtamanKR, Rawleenc, Rizarttt, sqitey, stiffmeds, TheBasti82, TheLich, TheRareKiwi, Tiagorgon, Tristanace2, Vardigard, veekay, xengulai, zveryga5.
 
 ## License
 
@@ -403,10 +403,10 @@ This is an unofficial fan-made mod. It is not affiliated with or endorsed by the
   <a href="https://www.freerangegames.com/"><img src="assets/free-range-games.png" alt="Free Range Games" height="60"></a>
   <a href="https://www.middleearth.com/"><img src="assets/middle-earth-enterprises.png" alt="Middle-earth Enterprises" height="60"></a>
   &nbsp;&nbsp;
-  <a href="https://linktr.ee/spezial_k"><img src="assets/mereak-coin.png" alt="Adventures of Mereak Firmaxe coin by Special K" height="60"></a>
-  <a href="https://linktr.ee/spezial_k"><img src="assets/clan-firmaxe-crest.png" alt="Clan Firmaxe crest by Special K" height="60"></a>
-  <a href="https://linktr.ee/spezial_k"><img src="assets/builders-guild-emblem.png" alt="Builders' Guild emblem by Special K" height="60"></a>
+  <a href="https://linktr.ee/spezial_k"><img src="assets/mereak-coin.png" alt="Adventures of Mereak Firmaxe coin by Spezial_K" height="60"></a>
+  <a href="https://linktr.ee/spezial_k"><img src="assets/clan-firmaxe-crest.png" alt="Clan Firmaxe crest by Spezial_K" height="60"></a>
+  <a href="https://linktr.ee/spezial_k"><img src="assets/builders-guild-emblem.png" alt="Builders' Guild emblem by Spezial_K" height="60"></a>
 </p>
 <p align="center">
-  <sub>The game and company logos belong to their owners and are shown only to point to them. This project is fan-made and unofficial. Coin, crest and emblem artwork by <a href="https://linktr.ee/spezial_k">Special K</a>.</sub>
+  <sub>The game and company logos belong to their owners and are shown only to point to them. This project is fan-made and unofficial. Coin, crest and emblem artwork by <a href="https://linktr.ee/spezial_k">Spezial_K</a>.</sub>
 </p>
