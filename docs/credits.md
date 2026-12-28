@@ -123,6 +123,7 @@ Advanced Builder 2's code is its own. These authors' mods inspired some of its s
 | Stack Split | [Stack Split](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/107) | Tiagorgon |
 | Move Speed, Jump Height | [Edit Jump Height](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/60) | EnvyOfMen |
 | First Person Perspective | [First Person Toggle](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/113) | Tiagorgon |
+| Remove Fog | [No-HUD-No-Effects](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/80) | Gametism |
 | Convert Materials | [ConvertRecipes](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/39) | TheLich |
 | Automatic Storage Management | [AutoStore](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/37) | TheLich |
 

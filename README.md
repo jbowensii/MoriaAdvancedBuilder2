@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Beta build 1.0.3" src="https://img.shields.io/badge/beta-1.0.3-orange">
+  <img alt="Beta build 1.1.1" src="https://img.shields.io/badge/beta-1.1.1-orange">
   <img alt="Platforms: Epic, Steam, Dedicated server" src="https://img.shields.io/badge/platforms-Epic%20%7C%20Steam%20%7C%20Dedicated%20server-blue">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
 </p>
@@ -17,7 +17,7 @@
 <p align="center">
   <a href="../../releases"><b>Download</b></a> ·
   <a href="docs/install.md">Install guide</a> ·
-  <a href="docs/release-notes/1.0.3.md">Release notes</a> ·
+  <a href="docs/release-notes/1.1.1.md">Release notes</a> ·
   <a href="docs/credits.md">Credits</a> ·
   <a href="../../issues">Report a problem</a>
 </p>
@@ -72,13 +72,14 @@ Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a 
 It is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.com/jbowensii/MoriaAdvancedBuilder).
 
 > [!NOTE]
-> **This is a beta.** The current build is **1.0.3**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/1.0.3.md) list the known issues.
+> **This is a beta.** The current build is **1.1.1**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/1.1.1.md) list the known issues.
 
 This repository holds the documentation and the installer downloads. The mod's source code is not published here.
 
 ## Contents
 
 - [Get the game](#get-the-game)
+- [What is new since 1.0.3](#what-is-new-since-103)
 - [Download and install](#download-and-install)
 - [Windows warning: check the publisher](#windows-warning-check-the-publisher)
 - [Features](#features)
@@ -86,6 +87,7 @@ This repository holds the documentation and the installer downloads. The mod's s
   - [Building](#building)
   - [Ready-made buildings](#ready-made-buildings)
   - [Tobi's content](#tobis-content)
+  - [Armor and beards](#armor-and-beards)
   - [Goat companion](#goat-companion)
   - [New world types](#new-world-types)
   - [Storage and inventory](#storage-and-inventory)
@@ -100,9 +102,20 @@ This repository holds the documentation and the installer downloads. The mod's s
 - [Credits](#credits)
 - [License](#license)
 
+## What is new since 1.0.3
+
+- **29 new armor pieces**, including the Firmaxe, Khazad-dum, Iron Hills, Royal Guard, Caravan and Southern Folk sets.
+- **Nine new beards** in the character creator.
+- **Goat gear and coat colors:** a bridle, a helm, two harnesses you can dye, and ten coats.
+- **Legacy worlds play the full campaign story.** Create a new Legacy world for this.
+- **New settings:** Prefer Same Piece, Remove Fog, Area Preload and NPC Ranged Weapons.
+- **Important fixes:** worlds that could never learn the Camp Hearth, sandbox story goals that could not be finished, and goat gear that ended up in your death bag.
+
+Everyone who plays together, and the server, must update to the same build. Some of this has not been tested in the game yet: the [release notes](docs/release-notes/1.1.1.md) say which parts, and list every change.
+
 ## Download and install
 
-1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v1.0.3_BETA.exe`.
+1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v1.1.1_BETA.exe`.
 2. Close the game. Setup will not install while the game is running.
 3. Run the installer. Windows may show a warning first: see [Windows warning](#windows-warning-check-the-publisher) below.
 4. On the **Game Location** page, pick **Steam** or **Epic Games Store**. Setup finds the game for you.
@@ -175,12 +188,17 @@ Each of the three tabs has a **Reset to Base Game Defaults** button. Almost ever
 | Build Rotation Step (degrees) | Player | The rotation step you start with. |
 | Wider Building View, Build Camera Distance (farther) | Player | A wider camera while placing, and how far back it sits. |
 | Micro Adjust Building Pieces | Server owner | Allows or blocks tilting pieces. On by default. |
+| Prefer Same Piece | Player | A piece snaps to the same piece first, then to the same material and kind. Never picks a weaker spot. Off by default. |
 | Hearth-Free Building | Server owner | Build without a hearth nearby: Off, Selected items or All items. |
 | Ignore Build Stability | Server owner | Pieces can reach much farther from their supports. |
 | Instant Monuments | Server owner | Monuments skip the waiting time between stages. |
 | More Monuments | Server owner | After all 7 monuments are built, place extra copies of the buildable ones. |
 | No Cost Building (Cheats) | Server owner | Build without materials. |
 | Manage World Scenery (Experimental) (Cheats) | Server owner | Identify, remove and restore scenery such as walls, pillars, fences and clutter with <kbd>Numpad 1</kbd>, <kbd>2</kbd> and <kbd>3</kbd>. |
+
+You can also build outdoors, in Dimrill Dale and at the Trading Post in Hollin.
+
+To show off a full set of armor, build a **Shop Mannequin Armor Stand**, with or without a head.
 
 Many props also snap together now, such as fences, ladders, rope barriers, frames and trims. Snapping is still being tested: please report any piece that will not snap.
 
@@ -206,13 +224,33 @@ TobiIchiro's content is part of the mod. You do not install his mods separately,
 - Runes can go on bows, crossbows, arrows, bolts and shields.
 - **Arachnophobia (no spiders)** (Tweaks > General): lizards take the place of the spiders. *Server owner; needs a game restart.*
 
+### Armor and beards
+
+29 armor pieces made for this mod, crafted at the game's own stations.
+
+| Set | Pieces |
+|---|---|
+| Firmaxe | Plate Chest, Plate Kilt, Plumed Helm, Plate Gloves |
+| Khazad-dum | Chest, Boots, Gauntlets |
+| Iron Hills | Heavy Chest, Heavy Legs, Heavy Gauntlets, Crowned Helm, Guarded Helm |
+| Red Mountain Royal Guard | Chest, Boots, Gloves, Helm |
+| Caravan | Guard Chest, Boots, Guard Gloves, Guard Helm |
+| Blue Mountains | Mail Chest, Scale Chest, Scale Feet, Merchant Chest, Heavy Leather Boots |
+| Southern Folk | Chest, Boots |
+| Trousers | Wrapped Leggings, Striped Baggy Trousers |
+
+Many of the pieces can be dyed. The [release notes](docs/release-notes/1.1.1.md) list the ones that cannot be dyed yet.
+
+The character creator has nine new beards, **Beard A** to **Beard I**. You can change their hair and metal colors.
+
 ### Goat companion
 
 - A goat that follows you and carries your bags.
 - Look at the goat and press <kbd>E</kbd> for its menu: **Open**, **Follow**, **Stay**, **Dismiss** and **Rename**.
 - The **Goat Bell** calls the goat and sends it away.
 - The goat has its own **Goat Stable** with bag slots and **Goat Masterwork Slots**.
-- **Goat Outfit** picks its look: Default, Porter, Porter B or Chest. *Player.*
+- **Head and Harness slots** hold the goat's gear, made at the Workbench: the Anduin Goat Bridle or the Erebor Harness with Helm, and the Anduin Harness or the Erebor Harness. The two harnesses can be dyed.
+- **Goat Texture** picks its coat, from ten: Classic White, Bree, Bondi, Flekkr, Pale Horn Goat, Blackroot Goat, Shire, Umbarean, Tall Tolfalas and Rhunic Red. *Player.*
 - **Goat Stable Inventory Listed while Storing** lists what goes into the stable when you store the goat. *Player.*
 
 ### New world types
@@ -222,11 +260,11 @@ Two new world types appear next to Campaign and Sandbox when you create a world.
 | World type | What it is |
 |---|---|
 | **Bundushathûr** | The Campaign with new areas: Cloudyhead, the Dwarven Workshops and wild drakes. |
-| **Legacy**\* | The Sandbox with the same new areas. |
+| **Legacy**\* | The Sandbox with the same new areas. A new Legacy world plays the full campaign story. |
 
 \* *You must own all the DLC packs for the game to create or join a Legacy world.*
 
-These worlds are single player only for now: friends cannot join them yet. A world made this way needs AB2 to load.
+Friends can join these worlds when they run the same build of AB2. A world made this way needs AB2 to load.
 
 ### Storage and inventory
 
@@ -281,6 +319,7 @@ Always on, no setting:
 | NPC Bed Close Enough, NPC Bed Loop Recovery | Server owner | Help dwarves get into bed instead of standing next to it. |
 | NPC Goal Snap, NPC Partial Path Check, NPC Safe Unstuck, NPC Station Path Check | Server owner | Help dwarves that get stuck or cannot reach their goal. |
 | Orc Climbing, Enemy Climbing Difficulty | Server owner | Orcs, goblins and uruks climb ledges, on the difficulties you choose. They still cannot open doors. |
+| NPC Ranged Weapons | Server owner | Settlement dwarves who hold a crossbow or bow, and carry its ammunition, shoot at enemies. Off by default. |
 | Peaceful Mode | Server owner | No new enemies spawn. |
 | Enable Enemy Health Bar | Player | A health bar over enemies, with options for color, names, numbers, size, distance and how many bars show. |
 
@@ -292,6 +331,8 @@ Always on, no setting:
 | Minimap: Display | Player | Normal, Unobscured (keeps working in the deepest areas) or Hidden. |
 | Minimap: Zoom Step | Player | Zoom the minimap with <kbd>Page Up</kbd>, <kbd>Page Down</kbd> and <kbd>End</kbd>. |
 | Minimap: Current Level Only | Player | Shows only the level you stand on. |
+| Remove Fog | Player | Clears the game's fog and haze so you can see farther. |
+| Area Preload | Player | Keeps more nearby areas loaded, so fewer places pop in as you walk: Game Default, More or Most. |
 | First Person Perspective | Player | Play in first person. |
 | Hide Chat Window | Player | Hides the chat window. On by default. |
 | Hide Material Requirements | Player | Hides the material requirements. |
@@ -355,11 +396,11 @@ Most of these translations were made by machine and have not been checked by a n
 
 Open an issue on this repository's [Issues](../../issues) page. Please include:
 
-- the build number (for example 1.0.3), and whether you play on Epic, Steam or a server;
+- the build number (for example 1.1.1), and whether you play on Epic, Steam or a server;
 - what you did and what happened;
 - for a crash, the game's log folder: `%LOCALAPPDATA%\Moria\Saved\Logs`.
 
-Check the known issues in the [release notes](docs/release-notes/1.0.3.md) first.
+Check the known issues in the [release notes](docs/release-notes/1.1.1.md) first.
 
 ## Credits
 
