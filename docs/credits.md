@@ -29,6 +29,55 @@ This is the Advanced Builder 2 block from the game's own credits screen, in the 
 
 - [Spezial_K](https://linktr.ee/spezial_k)
 
+### Special Thanks to Creative Contributors
+
+**Noobdelux**
+
+- Noobdelux banner and flag
+
+**JuBo**
+
+- JuBo's Adventures Flag and Banner
+- Soft Wheaten Tea
+- Epic Statues
+- Fountains
+
+**Axbeard**
+
+- JuBo's Adventures Guard Post and Gigant Banner
+- Axbeard Banner set
+- Skeggja of Clan Axbeard
+- Ashen Steel Ingot
+- Mark of Ullr rune
+- Nakbûr Khazâd
+- Bûrzul-khuzdâ
+- Chooks Expansion
+- Axpick
+- DenMother's Indignation
+- Nana's Requital
+- Travelers Tokens and Travelers Camps
+
+**Kelaeriel**
+
+- Kelaeriel Banner set
+
+**Mereak Firmaxe**
+
+- Firmaxe Clan Items
+
+**Guy**
+
+- Durin's War Axe
+- Durin's Battle Hammer
+- Iron Hills Mattock
+- Iron Hills War Mattock
+- Iron Hills Short Sword
+
+**Pyrovec**
+
+- Narâg-Azkâr
+- Azkâr-Sigil
+
 ### Inspiration taken from mods on Nexus Mods
 
 Thank you to these authors:

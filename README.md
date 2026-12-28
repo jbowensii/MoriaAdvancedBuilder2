@@ -369,11 +369,12 @@ Check the known issues in the [release notes](docs/release-notes/1.0.3.md) first
 - **Narknon**: mod technical genius.
 - **[Spezial_K](https://linktr.ee/spezial_k)**: the Builders' Guild emblem (the installer and app icon) and many of the sign and banner graphics.
 - **Goat Bell icon:** "Gold hand bell illustration, wooden handle" © [Christos Georghiou](https://www.dreamstime.com/krisdog_info) | Dreamstime.com (ID 35915058).
+- **Creative contributors:** Noobdelux, JuBo, Axbeard, Kelaeriel, Mereak Firmaxe, Guy and Pyrovec, for banners, flags, statues, fountains, weapons, runes, items and more. Their full list is in [docs/credits.md](docs/credits.md).
 - **Nexus Mods authors:** many settings started as ideas from other Return to Moria mods. Thank you to all of them.
 
 The full list, with every name from the in-game credits, is in [docs/credits.md](docs/credits.md).
 
-**Everyone credited:** Mereak Firmaxe, TobiIchiro, Princess Мяу, Narknon, Spezial_K, Christos Georghiou, Delapouite, BestDanielNet, Bibbizz, bronek0190, Chistix, DanielRas42, Deathmajesty, DelawarUA, Discrepancy, Dogmeeeet, EnvyOfMen, Gametism, Gimuri, GreenGorilla23, GreyPixelcz, Instanity, kenuaena, Kozary, mag2eck, momenaya, Neks512, nimrod888, Orbardeg, OtamanKR, Rawleenc, Rizarttt, sqitey, stiffmeds, TheBasti82, TheLich, TheRareKiwi, Tiagorgon, Tristanace2, Vardigard, veekay, xengulai, zveryga5.
+**Everyone credited:** Mereak Firmaxe, TobiIchiro, Princess Мяу, Narknon, Spezial_K, Noobdelux, JuBo, Axbeard, Kelaeriel, Guy, Pyrovec, Christos Georghiou, Delapouite, BestDanielNet, Bibbizz, bronek0190, Chistix, DanielRas42, Deathmajesty, DelawarUA, Discrepancy, Dogmeeeet, EnvyOfMen, Gametism, Gimuri, GreenGorilla23, GreyPixelcz, Instanity, kenuaena, Kozary, mag2eck, momenaya, Neks512, nimrod888, Orbardeg, OtamanKR, Rawleenc, Rizarttt, sqitey, stiffmeds, TheBasti82, TheLich, TheRareKiwi, Tiagorgon, Tristanace2, Vardigard, veekay, xengulai, zveryga5.
 
 ## License
 
