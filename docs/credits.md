@@ -42,7 +42,7 @@ This is the Advanced Builder 2 block from the game's own credits screen, in the 
 - Epic Statues
 - Fountains
 
-**Axbeard**
+**AxBeard**
 
 - JuBo's Adventures Guard Post and Gigant Banner
 - Axbeard Banner set
@@ -78,6 +78,16 @@ This is the Advanced Builder 2 block from the game's own credits screen, in the 
 - Narâg-Azkâr
 - Azkâr-Sigil
 
+### Beta Testers
+
+- DelvingDwarf
+- AxBeard
+- JuBo
+- MsKasumi
+- TobiIchiro
+- Tekmaster
+- Guy
+
 ### Inspiration taken from mods on Nexus Mods
 
 Thank you to these authors:
@@ -88,12 +98,12 @@ Thank you to these authors:
 | DanielRas42 | Deathmajesty | DelawarUA | Discrepancy |
 | Dogmeeeet | EnvyOfMen | Gametism | Gimuri |
 | GreenGorilla23 | GreyPixelcz | Instanity | kenuaena |
-| Kozary | mag2eck | momenaya | Neks512 |
-| nimrod888 | Orbardeg | OtamanKR | Rawleenc |
-| Rizarttt | sqitey | stiffmeds | TheBasti82 |
-| TheLich | TheRareKiwi | Tiagorgon | tobiichiro |
-| Tristanace2 | Vardigard | veekay | xengulai |
-| zveryga5 | | | |
+| Kozary | mag2eck | momenaya | Moskaum |
+| Neks512 | nimrod888 | Orbardeg | OtamanKR |
+| PierrelucM | Rawleenc | Rizarttt | sqitey |
+| StephaneMod | stiffmeds | TheBasti82 | TheLich |
+| TheRareKiwi | Tiagorgon | tobiichiro | Tristanace2 |
+| Vardigard | veekay | xengulai | zveryga5 |
 
 ## Art
 
@@ -124,6 +134,9 @@ Advanced Builder 2's code is its own. These authors' mods inspired some of its s
 | Move Speed, Jump Height | [Edit Jump Height](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/60) | EnvyOfMen |
 | First Person Perspective | [First Person Toggle](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/113) | Tiagorgon |
 | Remove Fog | [No-HUD-No-Effects](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/80) | Gametism |
+| Field of View | [FOV Changer](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/130) | StephaneMod |
+| Recipe Pin | [Moria Recipe Tracker](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/129) | Moskaum |
+| Dwarf Work Range, Miners Go Through Doors | [Vein Marker Range](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/131) | PierrelucM |
 | Convert Materials | [ConvertRecipes](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/39) | TheLich |
 | Automatic Storage Management | [AutoStore](https://www.nexusmods.com/thelordoftheringsreturntomoria/mods/37) | TheLich |
 
@@ -136,7 +149,7 @@ Tobi's content came with its own thanks and asset credits. They are kept here.
 - Zeta1127: blueprints found inside Zeta's pack.
 - Sqitey: made the Free Building version of the mod.
 - [GreenGorilla23](https://www.nexusmods.com/profile/GreenGorilla23): shared findings on the inks.
-- BearKnuckle Brawler gloves and shield: designed as a special request from Axbeard.
+- BearKnuckle Brawler gloves and shield: designed as a special request from AxBeard.
 
 ### Free assets
 
@@ -172,7 +185,7 @@ Tobi's content came with its own thanks and asset credits. They are kept here.
 - [The Armory Collection](https://www.patreon.com/collection/1294745?view=expanded) from [Louis Lux](https://www.patreon.com/cw/louislux).
 - [Spear and Glaive A06](https://assetstore.unity.com/packages/3d/props/weapons/spear-and-glaive-a06-191868) from [Don_Falcone](https://assetstore.unity.com/publishers/23737).
 - [Lizard](https://www.fab.com/listings/a9d0ab47-4f54-43a3-b758-b81535a59290) by [3DRT-stock](https://www.fab.com/sellers/3DRT-stock), provided by Mereak Firmaxe.
-- [Chicken Basic Version](https://www.fab.com/listings/dcc84430-8d72-401f-b06d-fbfdf2d563c8), bought by Axbeard and created by [RifatBilalov](https://www.fab.com/sellers/RifatBilalov).
+- [Chicken Basic Version](https://www.fab.com/listings/dcc84430-8d72-401f-b06d-fbfdf2d563c8), bought by AxBeard and created by [RifatBilalov](https://www.fab.com/sellers/RifatBilalov).
 
 ### Assets from other mods
 

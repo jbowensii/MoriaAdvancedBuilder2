@@ -5,7 +5,7 @@ This guide is for players and server owners. Back to the [front page](../README.
 ## What you need
 
 - *The Lord of the Rings: Return to Moria* on Windows, from the Epic Games Store or Steam.
-- The installer for the build you want, from the [Releases](../../../releases) page. For the current beta the file is `AdvBuildMod2_Setup_v1.1.1_BETA.exe`.
+- The installer for the build you want, from the [Releases](../../../releases) page. For the current beta the file is `AdvBuildMod2_Setup_v1.1.5_BETA.exe`.
 
 ## Before you run it: check the publisher
 
@@ -50,6 +50,8 @@ One installer covers Epic and Steam.
 
 Run the newer installer over the old one. You do not need to uninstall first.
 
+From 1.1.5 on, the mod checks GitHub for a newer version each time the game starts, and tells you on the main menu. It downloads the installer only when you click **Download**, and you run it yourself. To switch this off, use **Check for Updates at Start** (Tweaks > General).
+
 ## Uninstall
 
 1. Close the game.
@@ -74,4 +76,4 @@ Your worlds and your own saved buildings are not removed. A world made with one 
 
 ## Problems
 
-Open an issue on the [Issues](../../../issues) page. For a crash, include the game's log folder: `%LOCALAPPDATA%\Moria\Saved\Logs`.
+Open an issue on the [Issues](../../../issues) page. For a crash, include the game's log folder: `%LOCALAPPDATA%\Moria\Saved\Logs`. Look through the logs before you post them, because they can hold personal details such as an email address.

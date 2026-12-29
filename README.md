@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Beta build 1.1.1" src="https://img.shields.io/badge/beta-1.1.1-orange">
+  <img alt="Beta build 1.1.5" src="https://img.shields.io/badge/beta-1.1.5-orange">
   <img alt="Platforms: Epic, Steam, Dedicated server" src="https://img.shields.io/badge/platforms-Epic%20%7C%20Steam%20%7C%20Dedicated%20server-blue">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
 </p>
@@ -17,7 +17,7 @@
 <p align="center">
   <a href="../../releases"><b>Download</b></a> ·
   <a href="docs/install.md">Install guide</a> ·
-  <a href="docs/release-notes/1.1.1.md">Release notes</a> ·
+  <a href="docs/release-notes/1.1.5.md">Release notes</a> ·
   <a href="docs/credits.md">Credits</a> ·
   <a href="../../issues">Report a problem</a>
 </p>
@@ -72,14 +72,14 @@ Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a 
 It is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.com/jbowensii/MoriaAdvancedBuilder).
 
 > [!NOTE]
-> **This is a beta.** The current build is **1.1.1**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/1.1.1.md) list the known issues.
+> **This is a beta.** The current build is **1.1.5**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/1.1.5.md) list the known issues.
 
 This repository holds the documentation and the installer downloads. The mod's source code is not published here.
 
 ## Contents
 
 - [Get the game](#get-the-game)
-- [What is new since 1.0.3](#what-is-new-since-103)
+- [What is new since 1.1.1](#what-is-new-since-111)
 - [Download and install](#download-and-install)
 - [Windows warning: check the publisher](#windows-warning-check-the-publisher)
 - [Features](#features)
@@ -102,20 +102,20 @@ This repository holds the documentation and the installer downloads. The mod's s
 - [Credits](#credits)
 - [License](#license)
 
-## What is new since 1.0.3
+## What is new since 1.1.1
 
-- **29 new armor pieces**, including the Firmaxe, Khazad-dum, Iron Hills, Royal Guard, Caravan and Southern Folk sets.
-- **Nine new beards** in the character creator.
-- **Goat gear and coat colors:** a bridle, a helm, two harnesses you can dye, and ten coats.
-- **Legacy worlds play the full campaign story.** Create a new Legacy world for this.
-- **New settings:** Prefer Same Piece, Remove Fog, Area Preload and NPC Ranged Weapons.
-- **Important fixes:** worlds that could never learn the Camp Hearth, sandbox story goals that could not be finished, and goat gear that ended up in your death bag.
+- **Movable statues.** Disassemble a small statue you repaired, and build it again where you like. New stairs and a base go with it.
+- **Wardrobe.** Save whole outfits with the new Outfits button. The mod's 29 armor pieces now have wardrobe looks.
+- **New pieces:** 43 mining machinery pieces, 9 market tents, 20 stall colors and the Great Forge Bellows.
+- **New settings:** Recipe Pin, Field of View, Dwarf Work Range, Miners Go Through Doors and an update check at game start.
+- **Legacy worlds:** most of the mod's armor is now learned from fragments that repaired statues give.
+- **Important fixes:** beards, gloves and boots with holes, No Cost Building, keys that did not stay bound, orc camps without loot, and many pieces that did not snap.
 
-Everyone who plays together, and the server, must update to the same build. Some of this has not been tested in the game yet: the [release notes](docs/release-notes/1.1.1.md) say which parts, and list every change.
+Everyone who plays together, and the server, must update to the same build. Much of this has not been tested in the game yet: the [release notes](docs/release-notes/1.1.5.md) say which parts, and list every change.
 
 ## Download and install
 
-1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v1.1.1_BETA.exe`.
+1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v1.1.5_BETA.exe`.
 2. Close the game. Setup will not install while the game is running.
 3. Run the installer. Windows may show a warning first: see [Windows warning](#windows-warning-check-the-publisher) below.
 4. On the **Game Location** page, pick **Steam** or **Epic Games Store**. Setup finds the game for you.
@@ -191,10 +191,11 @@ Each of the three tabs has a **Reset to Base Game Defaults** button. Almost ever
 | Prefer Same Piece | Player | A piece snaps to the same piece first, then to the same material and kind. Never picks a weaker spot. Off by default. |
 | Hearth-Free Building | Server owner | Build without a hearth nearby: Off, Selected items or All items. |
 | Ignore Build Stability | Server owner | Pieces can reach much farther from their supports. |
+| Pick Up Repaired Statues | Server owner | Press <kbd>E</kbd> at a small statue you repaired and choose **Disassemble**. You get a token to build it elsewhere. Durin monuments stay where they are. On by default. |
 | Instant Monuments | Server owner | Monuments skip the waiting time between stages. |
 | More Monuments | Server owner | After all 7 monuments are built, place extra copies of the buildable ones. |
-| No Cost Building (Cheats) | Server owner | Build without materials. |
-| Manage World Scenery (Experimental) (Cheats) | Server owner | Identify, remove and restore scenery such as walls, pillars, fences and clutter with <kbd>Numpad 1</kbd>, <kbd>2</kbd> and <kbd>3</kbd>. |
+| No Cost Building (Cheats) | Server owner | Build, repair and enchant without materials. |
+| Manage World Scenery (Experimental) (Cheats) | Server owner | Identify, remove and restore scenery such as walls, pillars, fences, clutter, vents and bear dens with <kbd>Numpad 1</kbd>, <kbd>2</kbd> and <kbd>3</kbd>. |
 
 You can also build outdoors, in Dimrill Dale and at the Trading Post in Hollin.
 
@@ -239,7 +240,9 @@ TobiIchiro's content is part of the mod. You do not install his mods separately,
 | Southern Folk | Chest, Boots |
 | Trousers | Wrapped Leggings, Striped Baggy Trousers |
 
-Many of the pieces can be dyed. The [release notes](docs/release-notes/1.1.1.md) list the ones that cannot be dyed yet.
+All of them can be dyed except the Caravan Guard Helm, which is all metal. Their looks are in the wardrobe too. In Legacy worlds you learn most of them from fragments that repaired statues give.
+
+**Outfits**, a button in the wardrobe, saves the looks and dyes you are wearing, so you can put them on again later. *Player.*
 
 The character creator has nine new beards, **Beard A** to **Beard I**. You can change their hair and metal colors.
 
@@ -296,6 +299,7 @@ Always on, no setting:
 |---|---|---|
 | Auto Collect Ingots | Server owner | Finished items in a crafting station go into the pack of a player standing within 5, 10 or 20 meters. |
 | Convert Materials | Server owner | Adds 13 conversion recipes, such as Stone to Granite and Scrap to Iron Ingot. |
+| Recipe Pin | Player | Pins a build piece or recipe, and lists its materials under the minimap. Off by default. |
 | Remember Last Crafted Item | Player | The crafting screen stays on the recipe you picked. |
 | Instant Crafting (Cheats) | Server owner | Crafting takes almost no time. |
 | Earlier Elven Farmbox | Server owner | The Elven Farmbox uses earlier, cheaper materials. |
@@ -313,6 +317,8 @@ Always on, no setting:
 | Setting | Who | What it does |
 |---|---|---|
 | Max NPCs per Delving, Max NPCs in the World | Server owner | More settlement dwarves. |
+| Dwarf Work Range | Server owner | How far from the settlement your dwarves go to work, up to 250 meters. |
+| Miners Go Through Doors | Server owner | Miners can choose Vein Markers behind closed doors. Orcs then head for closed doors too. Off by default. |
 | Endless Recruits | Server owner | Keeps recruits coming when you already have many dwarves. |
 | NPC Dwarf Climbing | Server owner | Settlement dwarves climb or jump onto ledges to reach their bed or work spot. On by default. |
 | NPC Door Fix | Server owner | Dwarves open and close doors more reliably. |
@@ -333,6 +339,7 @@ Always on, no setting:
 | Minimap: Current Level Only | Player | Shows only the level you stand on. |
 | Remove Fog | Player | Clears the game's fog and haze so you can see farther. |
 | Area Preload | Player | Keeps more nearby areas loaded, so fewer places pop in as you walk: Game Default, More or Most. |
+| Field of View | Player | How wide your camera sees: Game Default, or 70 to 120 degrees. |
 | First Person Perspective | Player | Play in first person. |
 | Hide Chat Window | Player | Hides the chat window. On by default. |
 | Hide Material Requirements | Player | Hides the material requirements. |
@@ -340,6 +347,7 @@ Always on, no setting:
 | Fast Resurrection | Player | A much shorter wake-up after you respawn. |
 | Unlimited Singing | Server owner | No waiting between songs, and song buffs can run together. |
 | Sing (random song) | Player | <kbd>;</kbd> starts or stops a song. |
+| Check for Updates at Start | Player | Asks GitHub at game start if there is a newer version. Downloads only when you click, and never runs the installer. On by default. |
 | Where Am I | Player | <kbd>Insert</kbd> shows your zone, room, biome and nearest building. |
 | Save Game | Player | <kbd>F12</kbd> saves the game. On a server, the owner allows it with **Allow Players to Save the Game**. On by default. |
 
@@ -396,11 +404,11 @@ Most of these translations were made by machine and have not been checked by a n
 
 Open an issue on this repository's [Issues](../../issues) page. Please include:
 
-- the build number (for example 1.1.1), and whether you play on Epic, Steam or a server;
+- the build number (for example 1.1.5), and whether you play on Epic, Steam or a server;
 - what you did and what happened;
-- for a crash, the game's log folder: `%LOCALAPPDATA%\Moria\Saved\Logs`.
+- for a crash, the game's log folder: `%LOCALAPPDATA%\Moria\Saved\Logs`. Look through the logs before you post them, because they can hold personal details such as an email address.
 
-Check the known issues in the [release notes](docs/release-notes/1.1.1.md) first.
+Check the known issues in the [release notes](docs/release-notes/1.1.5.md) first.
 
 ## Credits
 
@@ -410,12 +418,13 @@ Check the known issues in the [release notes](docs/release-notes/1.1.1.md) first
 - **Narknon**: mod technical genius.
 - **[Spezial_K](https://linktr.ee/spezial_k)**: the Builders' Guild emblem (the installer and app icon) and many of the sign and banner graphics.
 - **Goat Bell icon:** "Gold hand bell illustration, wooden handle" © [Christos Georghiou](https://www.dreamstime.com/krisdog_info) | Dreamstime.com (ID 35915058).
-- **Creative contributors:** Noobdelux, JuBo, Axbeard, Kelaeriel, Mereak Firmaxe, Guy and Pyrovec, for banners, flags, statues, fountains, weapons, runes, items and more. Their full list is in [docs/credits.md](docs/credits.md).
+- **Creative contributors:** Noobdelux, JuBo, AxBeard, Kelaeriel, Mereak Firmaxe, Guy and Pyrovec, for banners, flags, statues, fountains, weapons, runes, items and more. Their full list is in [docs/credits.md](docs/credits.md).
+- **Beta testers:** DelvingDwarf, AxBeard, JuBo, MsKasumi, TobiIchiro, Tekmaster and Guy. Thank you for testing the beta builds and reporting bugs.
 - **Nexus Mods authors:** many settings started as ideas from other Return to Moria mods. Thank you to all of them.
 
 The full list, with every name from the in-game credits, is in [docs/credits.md](docs/credits.md).
 
-**Everyone credited:** Mereak Firmaxe, TobiIchiro, Princess Мяу, Narknon, Spezial_K, Noobdelux, JuBo, Axbeard, Kelaeriel, Guy, Pyrovec, Christos Georghiou, Delapouite, BestDanielNet, Bibbizz, bronek0190, Chistix, DanielRas42, Deathmajesty, DelawarUA, Discrepancy, Dogmeeeet, EnvyOfMen, Gametism, Gimuri, GreenGorilla23, GreyPixelcz, Instanity, kenuaena, Kozary, mag2eck, momenaya, Neks512, nimrod888, Orbardeg, OtamanKR, Rawleenc, Rizarttt, sqitey, stiffmeds, TheBasti82, TheLich, TheRareKiwi, Tiagorgon, Tristanace2, Vardigard, veekay, xengulai, zveryga5.
+**Everyone credited:** Mereak Firmaxe, TobiIchiro, Princess Мяу, Narknon, Spezial_K, Noobdelux, JuBo, AxBeard, Kelaeriel, Guy, Pyrovec, DelvingDwarf, MsKasumi, Tekmaster, Christos Georghiou, Delapouite, BestDanielNet, Bibbizz, bronek0190, Chistix, DanielRas42, Deathmajesty, DelawarUA, Discrepancy, Dogmeeeet, EnvyOfMen, Gametism, Gimuri, GreenGorilla23, GreyPixelcz, Instanity, kenuaena, Kozary, mag2eck, momenaya, Moskaum, Neks512, nimrod888, Orbardeg, OtamanKR, PierrelucM, Rawleenc, Rizarttt, sqitey, StephaneMod, stiffmeds, TheBasti82, TheLich, TheRareKiwi, Tiagorgon, Tristanace2, Vardigard, veekay, xengulai, zveryga5.
 
 ## License
 
