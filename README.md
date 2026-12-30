@@ -1,3 +1,5 @@
+*This website and Advanced Builder 2.0 are forged by Dwarves with the responsible assistance of AI.*
+
 <p align="center">
   <a href="https://linktr.ee/spezial_k"><img src="assets/builders-guild-emblem-large.png" alt="Builders' Guild emblem by Spezial_K" width="200"></a>
 </p>
