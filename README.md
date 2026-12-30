@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Beta build 1.1.5" src="https://img.shields.io/badge/beta-1.1.5-orange">
+  <img alt="Beta build 1.1.6" src="https://img.shields.io/badge/beta-1.1.6-orange">
   <img alt="Platforms: Epic, Steam, Dedicated server" src="https://img.shields.io/badge/platforms-Epic%20%7C%20Steam%20%7C%20Dedicated%20server-blue">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
 </p>
@@ -17,7 +17,7 @@
 <p align="center">
   <a href="../../releases"><b>Download</b></a> ·
   <a href="docs/install.md">Install guide</a> ·
-  <a href="docs/release-notes/1.1.5.md">Release notes</a> ·
+  <a href="docs/release-notes/1.1.6.md">Release notes</a> ·
   <a href="docs/credits.md">Credits</a> ·
   <a href="../../issues">Report a problem</a>
 </p>
@@ -72,14 +72,14 @@ Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a 
 It is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.com/jbowensii/MoriaAdvancedBuilder).
 
 > [!NOTE]
-> **This is a beta.** The current build is **1.1.5**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/1.1.5.md) list the known issues.
+> **This is a beta.** The current build is **1.1.6**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/1.1.6.md) list the known issues.
 
 This repository holds the documentation and the installer downloads. The mod's source code is not published here.
 
 ## Contents
 
 - [Get the game](#get-the-game)
-- [What is new since 1.1.1](#what-is-new-since-111)
+- [What is new since 1.1.5](#what-is-new-since-115)
 - [Download and install](#download-and-install)
 - [Windows warning: check the publisher](#windows-warning-check-the-publisher)
 - [Features](#features)
@@ -102,20 +102,19 @@ This repository holds the documentation and the installer downloads. The mod's s
 - [Credits](#credits)
 - [License](#license)
 
-## What is new since 1.1.1
+## What is new since 1.1.5
 
-- **Movable statues.** Disassemble a small statue you repaired, and build it again where you like. New stairs and a base go with it.
-- **Wardrobe.** Save whole outfits with the new Outfits button. The mod's 29 armor pieces now have wardrobe looks.
-- **New pieces:** 43 mining machinery pieces, 9 market tents, 20 stall colors and the Great Forge Bellows.
-- **New settings:** Recipe Pin, Field of View, Dwarf Work Range, Miners Go Through Doors and an update check at game start.
-- **Legacy worlds:** most of the mod's armor is now learned from fragments that repaired statues give.
-- **Important fixes:** beards, gloves and boots with holes, No Cost Building, keys that did not stay bound, orc camps without loot, and many pieces that did not snap.
+- **Durin monuments** you have finished can now be disassembled and built again, each for one token.
+- **Recipes on servers:** joining a long-played world no longer leaves you with an almost empty Build menu. Setup adds one line to the game's `Engine.ini` for this.
+- **Pinned recipes** are marked as soon as you open the Build menu or a crafting station.
+- **Fixes:** statue bases and stairs no longer come back, no more crash removing a busy station with No Cost Building, statue pictures, exits on the mini map and beard F.
+- **Numpad 2** now removes scenery up to 5 meters away.
 
-Everyone who plays together, and the server, must update to the same build. Much of this has not been tested in the game yet: the [release notes](docs/release-notes/1.1.5.md) say which parts, and list every change.
+Everyone who plays together, and the server, must update to the same build. Nothing new in 1.1.6 has been tested in the game yet: the [release notes](docs/release-notes/1.1.6.md) list every change.
 
 ## Download and install
 
-1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v1.1.5_BETA.exe`.
+1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v1.1.6_BETA.exe`.
 2. Close the game. Setup will not install while the game is running.
 3. Run the installer. Windows may show a warning first: see [Windows warning](#windows-warning-check-the-publisher) below.
 4. On the **Game Location** page, pick **Steam** or **Epic Games Store**. Setup finds the game for you.
@@ -191,11 +190,11 @@ Each of the three tabs has a **Reset to Base Game Defaults** button. Almost ever
 | Prefer Same Piece | Player | A piece snaps to the same piece first, then to the same material and kind. Never picks a weaker spot. Off by default. |
 | Hearth-Free Building | Server owner | Build without a hearth nearby: Off, Selected items or All items. |
 | Ignore Build Stability | Server owner | Pieces can reach much farther from their supports. |
-| Pick Up Repaired Statues | Server owner | Press <kbd>E</kbd> at a small statue you repaired and choose **Disassemble**. You get a token to build it elsewhere. Durin monuments stay where they are. On by default. |
+| Pick Up Repaired Statues | Server owner | Press <kbd>E</kbd> at a small statue you repaired, or a Durin monument you finished, and choose **Disassemble**. You get a token to build it elsewhere. On by default. |
 | Instant Monuments | Server owner | Monuments skip the waiting time between stages. |
 | More Monuments | Server owner | After all 7 monuments are built, place extra copies of the buildable ones. |
 | No Cost Building (Cheats) | Server owner | Build, repair and enchant without materials. |
-| Manage World Scenery (Experimental) (Cheats) | Server owner | Identify, remove and restore scenery such as walls, pillars, fences, clutter, vents and bear dens with <kbd>Numpad 1</kbd>, <kbd>2</kbd> and <kbd>3</kbd>. |
+| Manage World Scenery (Experimental) (Cheats) | Server owner | Identify, remove and restore scenery such as walls, pillars, fences, clutter, vents and bear dens with <kbd>Numpad 1</kbd>, <kbd>2</kbd> and <kbd>3</kbd>. Removing reaches 5 meters. |
 
 You can also build outdoors, in Dimrill Dale and at the Trading Post in Hollin.
 
@@ -404,11 +403,11 @@ Most of these translations were made by machine and have not been checked by a n
 
 Open an issue on this repository's [Issues](../../issues) page. Please include:
 
-- the build number (for example 1.1.5), and whether you play on Epic, Steam or a server;
+- the build number (for example 1.1.6), and whether you play on Epic, Steam or a server;
 - what you did and what happened;
 - for a crash, the game's log folder: `%LOCALAPPDATA%\Moria\Saved\Logs`. Look through the logs before you post them, because they can hold personal details such as an email address.
 
-Check the known issues in the [release notes](docs/release-notes/1.1.5.md) first.
+Check the known issues in the [release notes](docs/release-notes/1.1.6.md) first.
 
 ## Credits
 
