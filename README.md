@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img alt="Beta build 1.1.6" src="https://img.shields.io/badge/beta-1.1.6-orange">
+  <img alt="Beta build 1.1.7" src="https://img.shields.io/badge/beta-1.1.7-orange">
   <img alt="Platforms: Epic, Steam, Dedicated server" src="https://img.shields.io/badge/platforms-Epic%20%7C%20Steam%20%7C%20Dedicated%20server-blue">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
 </p>
@@ -19,7 +19,7 @@
 <p align="center">
   <a href="../../releases"><b>Download</b></a> ·
   <a href="docs/install.md">Install guide</a> ·
-  <a href="docs/release-notes/1.1.6.md">Release notes</a> ·
+  <a href="docs/release-notes/1.1.7.md">Release notes</a> ·
   <a href="docs/credits.md">Credits</a> ·
   <a href="../../issues">Report a problem</a>
 </p>
@@ -74,14 +74,14 @@ Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a 
 It is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.com/jbowensii/MoriaAdvancedBuilder).
 
 > [!NOTE]
-> **This is a beta.** The current build is **1.1.6**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/1.1.6.md) list the known issues.
+> **This is a beta.** The current build is **1.1.7**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/1.1.7.md) list the known issues.
 
 This repository holds the documentation and the installer downloads. The mod's source code is not published here.
 
 ## Contents
 
 - [Get the game](#get-the-game)
-- [What is new since 1.1.5](#what-is-new-since-115)
+- [What is new since 1.1.6](#what-is-new-since-116)
 - [Download and install](#download-and-install)
 - [Windows warning: check the publisher](#windows-warning-check-the-publisher)
 - [Features](#features)
@@ -104,19 +104,17 @@ This repository holds the documentation and the installer downloads. The mod's s
 - [Credits](#credits)
 - [License](#license)
 
-## What is new since 1.1.5
+## What is new since 1.1.6
 
-- **Durin monuments** you have finished can now be disassembled and built again, each for one token.
-- **Recipes on servers:** joining a long-played world no longer leaves you with an almost empty Build menu. Setup adds one line to the game's `Engine.ini` for this.
-- **Pinned recipes** are marked as soon as you open the Build menu or a crafting station.
-- **Fixes:** statue bases and stairs no longer come back, no more crash removing a busy station with No Cost Building, statue pictures, exits on the mini map and beard F.
-- **Numpad 2** now removes scenery up to 5 meters away.
+- **New:** eight more beards, dwarf archers, a Keg Stand and a fillable Ale Keg, a movable Elven statue, Construction Site VII (20 x 30 m) and higher NPC limits.
+- **Fixes:** lamps and braziers give light, camp map stones behave, arches can be walked through, fountains show on servers, pipes and railings snap, and many more.
+- **Known issue:** Keep Items on Death does not work yet.
 
-Everyone who plays together, and the server, must update to the same build. Nothing new in 1.1.6 has been tested in the game yet: the [release notes](docs/release-notes/1.1.6.md) list every change.
+Everyone who plays together, and the server, must update to the same build. Part of 1.1.7 was tried solo on the Epic game; the [release notes](docs/release-notes/1.1.7.md) list every change and what is not tested.
 
 ## Download and install
 
-1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v1.1.6_BETA.exe`.
+1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v1.1.7_BETA.exe`.
 2. Close the game. Setup will not install while the game is running.
 3. Run the installer. Windows may show a warning first: see [Windows warning](#windows-warning-check-the-publisher) below.
 4. On the **Game Location** page, pick **Steam** or **Epic Games Store**. Setup finds the game for you.
@@ -405,11 +403,11 @@ Most of these translations were made by machine and have not been checked by a n
 
 Open an issue on this repository's [Issues](../../issues) page. Please include:
 
-- the build number (for example 1.1.6), and whether you play on Epic, Steam or a server;
+- the build number (for example 1.1.7), and whether you play on Epic, Steam or a server;
 - what you did and what happened;
 - for a crash, the game's log folder: `%LOCALAPPDATA%\Moria\Saved\Logs`. Look through the logs before you post them, because they can hold personal details such as an email address.
 
-Check the known issues in the [release notes](docs/release-notes/1.1.6.md) first.
+Check the known issues in the [release notes](docs/release-notes/1.1.7.md) first.
 
 ## Credits
 
