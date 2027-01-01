@@ -110,7 +110,7 @@ This repository holds the documentation and the installer downloads. The mod's s
 - **Fixes:** lamps and braziers give light, camp map stones behave, arches can be walked through, fountains show on servers, pipes and railings snap, and many more.
 - **Known issue:** Keep Items on Death does not work yet.
 
-Everyone who plays together, and the server, must update to the same build. Part of 1.1.7 was tried solo on the Epic game; the [release notes](docs/release-notes/1.1.7.md) list every change and what is not tested.
+Everyone who plays together, and the server, must update to the same build. 1.1.7 works on the Epic game, the Steam game and the dedicated server; the [release notes](docs/release-notes/1.1.7.md) list every change and what is not tested.
 
 ## Download and install
 
