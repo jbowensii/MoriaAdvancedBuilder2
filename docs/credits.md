@@ -42,7 +42,7 @@ This is the Advanced Builder 2 block from the game's own credits screen, in the 
 - Epic Statues
 - Fountains
 
-**AxBeard**
+**Axbeard**
 
 - JuBo's Adventures Guard Post and Gigant Banner
 - Axbeard Banner set
@@ -81,12 +81,14 @@ This is the Advanced Builder 2 block from the game's own credits screen, in the 
 ### Beta Testers
 
 - DelvingDwarf
-- AxBeard
+- Axbeard
 - JuBo
 - MsKasumi
 - TobiIchiro
-- Tekmaster
+- Tekhmaster
 - Guy
+- Dragorín
+- Grungni
 
 ### Inspiration taken from mods on Nexus Mods
 
@@ -149,7 +151,7 @@ Tobi's content came with its own thanks and asset credits. They are kept here.
 - Zeta1127: blueprints found inside Zeta's pack.
 - Sqitey: made the Free Building version of the mod.
 - [GreenGorilla23](https://www.nexusmods.com/profile/GreenGorilla23): shared findings on the inks.
-- BearKnuckle Brawler gloves and shield: designed as a special request from AxBeard.
+- BearKnuckle Brawler gloves and shield: designed as a special request from Axbeard.
 
 ### Free assets
 
@@ -185,7 +187,7 @@ Tobi's content came with its own thanks and asset credits. They are kept here.
 - [The Armory Collection](https://www.patreon.com/collection/1294745?view=expanded) from [Louis Lux](https://www.patreon.com/cw/louislux).
 - [Spear and Glaive A06](https://assetstore.unity.com/packages/3d/props/weapons/spear-and-glaive-a06-191868) from [Don_Falcone](https://assetstore.unity.com/publishers/23737).
 - [Lizard](https://www.fab.com/listings/a9d0ab47-4f54-43a3-b758-b81535a59290) by [3DRT-stock](https://www.fab.com/sellers/3DRT-stock), provided by Mereak Firmaxe.
-- [Chicken Basic Version](https://www.fab.com/listings/dcc84430-8d72-401f-b06d-fbfdf2d563c8), bought by AxBeard and created by [RifatBilalov](https://www.fab.com/sellers/RifatBilalov).
+- [Chicken Basic Version](https://www.fab.com/listings/dcc84430-8d72-401f-b06d-fbfdf2d563c8), bought by Axbeard and created by [RifatBilalov](https://www.fab.com/sellers/RifatBilalov).
 
 ### Assets from other mods
 

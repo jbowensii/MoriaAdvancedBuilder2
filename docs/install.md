@@ -5,7 +5,7 @@ This guide is for players and server owners. Back to the [front page](../README.
 ## What you need
 
 - *The Lord of the Rings: Return to Moria* on Windows, from the Epic Games Store or Steam.
-- The installer for the build you want, from the [Releases](../../../releases) page. For the current beta the file is `AdvBuildMod2_Setup_v1.1.6_BETA.exe`.
+- The installer for the build you want, from the [Releases](../../../releases) page. For the current beta the file is `AdvBuildMod2_Setup_v1.1.9_BETA.exe`.
 
 ## Before you run it: check the publisher
 

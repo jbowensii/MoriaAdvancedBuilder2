@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img alt="Beta build 1.1.7" src="https://img.shields.io/badge/beta-1.1.7-orange">
+  <img alt="Beta build 1.1.9" src="https://img.shields.io/badge/beta-1.1.9-orange">
   <img alt="Platforms: Epic, Steam, Dedicated server" src="https://img.shields.io/badge/platforms-Epic%20%7C%20Steam%20%7C%20Dedicated%20server-blue">
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
 </p>
@@ -19,7 +19,7 @@
 <p align="center">
   <a href="../../releases"><b>Download</b></a> ·
   <a href="docs/install.md">Install guide</a> ·
-  <a href="docs/release-notes/1.1.7.md">Release notes</a> ·
+  <a href="docs/release-notes/1.1.9.md">Release notes</a> ·
   <a href="docs/credits.md">Credits</a> ·
   <a href="../../issues">Report a problem</a>
 </p>
@@ -74,14 +74,14 @@ Moria Advanced Builder 2 (AB2) is a building and quality-of-life mod. It adds a 
 It is the successor to the [Khazad-dûm Advanced Builder Pack](https://github.com/jbowensii/MoriaAdvancedBuilder).
 
 > [!NOTE]
-> **This is a beta.** The current build is **1.1.7**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/1.1.7.md) list the known issues.
+> **This is a beta.** The current build is **1.1.9**. Many features have had little testing in real play, and some will have bugs. Try the mod in a world named "test" before you use it in a world you care about. The [release notes](docs/release-notes/1.1.9.md) list the known issues.
 
 This repository holds the documentation and the installer downloads. The mod's source code is not published here.
 
 ## Contents
 
 - [Get the game](#get-the-game)
-- [What is new since 1.1.6](#what-is-new-since-116)
+- [What is new since 1.1.7](#what-is-new-since-117)
 - [Download and install](#download-and-install)
 - [Windows warning: check the publisher](#windows-warning-check-the-publisher)
 - [Features](#features)
@@ -104,17 +104,17 @@ This repository holds the documentation and the installer downloads. The mod's s
 - [Credits](#credits)
 - [License](#license)
 
-## What is new since 1.1.6
+## What is new since 1.1.7
 
-- **New:** eight more beards, dwarf archers, a Keg Stand and a fillable Ale Keg, a movable Elven statue, Construction Site VII (20 x 30 m) and higher NPC limits.
-- **Fixes:** lamps and braziers give light, camp map stones behave, arches can be walked through, fountains show on servers, pipes and railings snap, and many more.
-- **Known issue:** Keep Items on Death does not work yet.
+- **New:** a Wrecking Tool, a Bow Table, a repairable Westgate statue, movable Muznakan altars, destroyable town grass, and quiet hearth areas with no new spawns inside.
+- **Fixes:** Keep Items on Death works, the new beards fit better, hanging bacon and chilies are easy to place, and more.
+- **Known issue:** the metal clasps on Beard H do not touch the beard.
 
-Everyone who plays together, and the server, must update to the same build. 1.1.7 works on the Epic game, the Steam game and the dedicated server; the [release notes](docs/release-notes/1.1.7.md) list every change and what is not tested.
+Everyone who plays together, and the server, must update to the same build. The [release notes](docs/release-notes/1.1.9.md) list every change and what is not tested.
 
 ## Download and install
 
-1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v1.1.7_BETA.exe`.
+1. Download the installer for the latest build from the [Releases](../../releases) page. For this build the file is `AdvBuildMod2_Setup_v1.1.9_BETA.exe`.
 2. Close the game. Setup will not install while the game is running.
 3. Run the installer. Windows may show a warning first: see [Windows warning](#windows-warning-check-the-publisher) below.
 4. On the **Game Location** page, pick **Steam** or **Epic Games Store**. Setup finds the game for you.
@@ -196,6 +196,13 @@ Each of the three tabs has a **Reset to Base Game Defaults** button. Almost ever
 | No Cost Building (Cheats) | Server owner | Build, repair and enchant without materials. |
 | Manage World Scenery (Experimental) (Cheats) | Server owner | Identify, remove and restore scenery such as walls, pillars, fences, clutter, vents and bear dens with <kbd>Numpad 1</kbd>, <kbd>2</kbd> and <kbd>3</kbd>. Removing reaches 5 meters. |
 
+**New tools, tables and statues**
+
+- **Wrecking Tool** (Advanced Forge): one strike breaks only the piece you aim at.
+- **Bow Table** (Build > Storage > Item): holds up to 4 crossbows and bows.
+- The defiled **Westgate statue** can be repaired and moved (not in Sandbox), and an emptied **Muznakan altar** can be rebuilt at home.
+- **Hearth areas** stay quiet: no new enemies, animals, rocks, ore or wild plants appear inside them.
+
 You can also build outdoors, in Dimrill Dale and at the Trading Post in Hollin.
 
 To show off a full set of armor, build a **Shop Mannequin Armor Stand**, with or without a head.
@@ -243,7 +250,7 @@ All of them can be dyed except the Caravan Guard Helm, which is all metal. Their
 
 **Outfits**, a button in the wardrobe, saves the looks and dyes you are wearing, so you can put them on again later. *Player.*
 
-The character creator has nine new beards, **Beard A** to **Beard I**. You can change their hair and metal colors.
+The character creator has eight new beards, **Beard B** to **Beard I**. You can change their hair and metal colors.
 
 ### Goat companion
 
@@ -403,11 +410,11 @@ Most of these translations were made by machine and have not been checked by a n
 
 Open an issue on this repository's [Issues](../../issues) page. Please include:
 
-- the build number (for example 1.1.7), and whether you play on Epic, Steam or a server;
+- the build number (for example 1.1.9), and whether you play on Epic, Steam or a server;
 - what you did and what happened;
 - for a crash, the game's log folder: `%LOCALAPPDATA%\Moria\Saved\Logs`. Look through the logs before you post them, because they can hold personal details such as an email address.
 
-Check the known issues in the [release notes](docs/release-notes/1.1.7.md) first.
+Check the known issues in the [release notes](docs/release-notes/1.1.9.md) first.
 
 ## Credits
 
@@ -417,13 +424,13 @@ Check the known issues in the [release notes](docs/release-notes/1.1.7.md) first
 - **Narknon**: mod technical genius.
 - **[Spezial_K](https://linktr.ee/spezial_k)**: the Builders' Guild emblem (the installer and app icon) and many of the sign and banner graphics.
 - **Goat Bell icon:** "Gold hand bell illustration, wooden handle" © [Christos Georghiou](https://www.dreamstime.com/krisdog_info) | Dreamstime.com (ID 35915058).
-- **Creative contributors:** Noobdelux, JuBo, AxBeard, Kelaeriel, Mereak Firmaxe, Guy and Pyrovec, for banners, flags, statues, fountains, weapons, runes, items and more. Their full list is in [docs/credits.md](docs/credits.md).
-- **Beta testers:** DelvingDwarf, AxBeard, JuBo, MsKasumi, TobiIchiro, Tekmaster and Guy. Thank you for testing the beta builds and reporting bugs.
+- **Creative contributors:** Noobdelux, JuBo, Axbeard, Kelaeriel, Mereak Firmaxe, Guy and Pyrovec, for banners, flags, statues, fountains, weapons, runes, items and more. Their full list is in [docs/credits.md](docs/credits.md).
+- **Beta testers:** DelvingDwarf, Axbeard, JuBo, MsKasumi, TobiIchiro, Tekhmaster, Guy, Dragorín, Grungni and Zeta1127. Thank you for testing the beta builds and reporting bugs.
 - **Nexus Mods authors:** many settings started as ideas from other Return to Moria mods. Thank you to all of them.
 
 The full list, with every name from the in-game credits, is in [docs/credits.md](docs/credits.md).
 
-**Everyone credited:** Mereak Firmaxe, TobiIchiro, Princess Мяу, Narknon, Spezial_K, Noobdelux, JuBo, AxBeard, Kelaeriel, Guy, Pyrovec, DelvingDwarf, MsKasumi, Tekmaster, Christos Georghiou, Delapouite, BestDanielNet, Bibbizz, bronek0190, Chistix, DanielRas42, Deathmajesty, DelawarUA, Discrepancy, Dogmeeeet, EnvyOfMen, Gametism, Gimuri, GreenGorilla23, GreyPixelcz, Instanity, kenuaena, Kozary, mag2eck, momenaya, Moskaum, Neks512, nimrod888, Orbardeg, OtamanKR, PierrelucM, Rawleenc, Rizarttt, sqitey, StephaneMod, stiffmeds, TheBasti82, TheLich, TheRareKiwi, Tiagorgon, Tristanace2, Vardigard, veekay, xengulai, zveryga5.
+**Everyone credited:** Mereak Firmaxe, TobiIchiro, Princess Мяу, Narknon, Spezial_K, Noobdelux, JuBo, Axbeard, Kelaeriel, Guy, Pyrovec, DelvingDwarf, MsKasumi, Tekhmaster, Dragorín, Grungni, Zeta1127, Christos Georghiou, Delapouite, BestDanielNet, Bibbizz, bronek0190, Chistix, DanielRas42, Deathmajesty, DelawarUA, Discrepancy, Dogmeeeet, EnvyOfMen, Gametism, Gimuri, GreenGorilla23, GreyPixelcz, Instanity, kenuaena, Kozary, mag2eck, momenaya, Moskaum, Neks512, nimrod888, Orbardeg, OtamanKR, PierrelucM, Rawleenc, Rizarttt, sqitey, StephaneMod, stiffmeds, TheBasti82, TheLich, TheRareKiwi, Tiagorgon, Tristanace2, Vardigard, veekay, xengulai, zveryga5.
 
 ## License
 
